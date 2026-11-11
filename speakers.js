@@ -63,10 +63,10 @@ window.DNS_SPEAKERS = {
   "title": "Senior leader, Deutsche Bank",
   "sessions": [
    {
-    "title": "What Success Doesn’t Show",
+    "title": "Beyond the Mask",
     "day": "Day 2",
     "when": "Tue · Jan 19",
-    "id": "s-what-success-doesnt-show",
+    "id": "s-beyond-the-mask",
     "role": ""
    }
   ]
@@ -78,10 +78,10 @@ window.DNS_SPEAKERS = {
   "img": "spk-tristan-lavender.jpg",
   "sessions": [
    {
-    "title": "What Success Doesn’t Show",
+    "title": "Beyond the Mask",
     "day": "Day 2",
     "when": "Tue · Jan 19",
-    "id": "s-what-success-doesnt-show",
+    "id": "s-beyond-the-mask",
     "role": "Moderator"
    }
   ]
@@ -92,10 +92,10 @@ window.DNS_SPEAKERS = {
   "title": "Senior leader, Deutsche Bank",
   "sessions": [
    {
-    "title": "What Success Doesn’t Show",
+    "title": "Beyond the Mask",
     "day": "Day 2",
     "when": "Tue · Jan 19",
-    "id": "s-what-success-doesnt-show",
+    "id": "s-beyond-the-mask",
     "role": ""
    }
   ]
