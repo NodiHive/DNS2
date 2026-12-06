@@ -345,6 +345,9 @@
   .modal-photo{ width:96px; height:96px; border-radius:50%; object-fit:cover; margin:0 auto 20px; display:flex; align-items:center; justify-content:center; border:2px solid var(--gold); background:var(--bg-panel-alt); font-family:'Fraunces', serif; font-size:30px; color:var(--gold-soft); }
   .modal-name{ font-family:'Fraunces', serif; font-weight:500; font-size:22px; color:var(--ink); margin:0 0 6px; }
   .modal-title{ font-size:13.5px; color:var(--gold-soft); margin:0; line-height:1.5; }
+  .modal-bio{ display:inline-block; margin-top:18px; font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:0.06em; text-transform:uppercase; color:var(--ice); text-decoration:none; border-bottom:1px solid rgba(160,200,230,0.35); padding-bottom:2px; }
+  .modal-bio:hover, .modal-bio:focus-visible{ color:var(--gold-soft); border-color:var(--gold-soft); }
+  .modal-bio[hidden]{ display:none; }
   .modal-close{ all:unset; position:absolute; top:14px; right:16px; cursor:pointer; font-family:'IBM Plex Mono', monospace; font-size:18px; color:var(--ink-muted); line-height:1; padding:6px; }
   .modal-close:hover, .modal-close:focus-visible{ color:var(--gold-soft); }
 
@@ -431,7 +434,13 @@
       </div>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
-        <a href="agenda.html" class="current">Agenda</a>
+        <div class="nav-drop" id="dropAgenda">
+          <button class="drop-toggle">Agenda <span class="caret">▾</span></button>
+          <div class="drop-panel">
+            <a href="agenda.html">Agenda at a Glance</a>
+            <a href="speakers.html">Confirmed Speakers</a>
+          </div>
+        </div>
         <div class="nav-drop" id="dropNew">
           <button class="drop-toggle">What's New <span class="caret">▾</span></button>
           <div class="drop-panel">
@@ -482,7 +491,13 @@
     <div class="cm-stem"></div>
     <div class="cm-grid">
 
-      <a class="cm-leaf" href="agenda.html"><span class="cm-dot"></span>Agenda</a>
+      <div class="cm-cluster">
+        <div class="cm-cluster-label"><span class="cm-dot-lg"></span>Agenda</div>
+        <div class="cm-children">
+          <a href="agenda.html">Agenda at a Glance</a>
+          <a href="speakers.html">Confirmed Speakers</a>
+        </div>
+      </div>
       <div class="cm-cluster">
         <div class="cm-cluster-label"><span class="cm-dot-lg"></span>What's New</div>
         <div class="cm-children">
@@ -524,7 +539,7 @@
   <div class="wrap">
     <p class="eyebrow">Full Week Overview</p>
     <h1>Agenda at a <em>glance</em>.</h1>
-    <p class="page-sub">Five days in Davos, with a parallel virtual program. Select a day to see its sessions, and tap any session to read more.</p>
+    <p class="page-sub">Five days in Davos, with a parallel virtual program. Select a day to see its sessions, and tap any session to read more. <a href="speakers.html" style="color:var(--gold-soft);">See all confirmed speakers &rarr;</a></p>
     <div class="placeholder-note"><strong>Subject to change:</strong> the program is still taking shape. Speakers, partners, and session details will be added as they are confirmed, and timings will be shared closer to the Summit.</div>
   </div>
   </div>
@@ -615,7 +630,7 @@
             <div class="a-body"><p class="lead">What if the perspective your organization most needs belongs to someone it has never learned to hear?</p><p>As leaders invest in artificial intelligence, an equally consequential question demands attention: are we creating the conditions for human intelligence to flourish? Drawing on her latest research into cognitive diversity in the age of AI, Dr. Maureen Dunne opens the Summit with a challenge to rethink cognitive infrastructure—the environments, relationships, and technologies that shape whose abilities are recognized, whose ideas influence decisions, and what we learn from one another. She explores how different minds and AI can complement one another, and why judgment, empathy, imagination, and learning across generations belong at the heart of leadership.</p><p>One Conversation. Every Room. brings this vision to life. Conceived as a living laboratory, the Summit invites people to experience Davos on their own terms, with personalized technology, supports, and adaptive environments—and the freedom to come and go, pause, and participate in ways that suit them. Through small experiments in collaboration, participants across neurotypes and generations will explore new possibilities for learning and work. Unveiling the Leadership Wall and introducing the Summit’s book project, Dunne asks how what we discover together can become part of our institutions—and part of what we pass on.</p><p>We need all kinds of minds. The responsibility of leadership is to ensure that what they see, know, and imagine has a chance to shape our shared future.</p><div class="a-people" data-people="dunne"></div></div>
           </details>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Discover Your Summit Experience</span><span class="tag">Orientation</span></div><p class="a-desc">Explore the personalized technology, participation options, and supports available throughout the Summit. Take a moment to find the spaces and ways of engaging that work for you.</p></div></div>
-          <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Opening Headline Keynote</span><span class="tag gold">Keynote</span></div><p class="a-desc">A fresh perspective to challenge assumptions and spark the conversations ahead.</p><p class="a-desc a-tba">Speaker reveal coming soon.</p></div></div>
+          <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Human Flourishing in the Age of AI</span><span class="tag gold">Keynote</span></div><p class="a-desc">Opening headline keynote from the Global Head of AI at a major technology firm.</p><p class="a-desc a-tba">Speaker announcement coming soon.</p></div></div>
           <details class="agenda-item" id="s-whose-mind-are-we-designing-for">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
@@ -653,18 +668,29 @@
             <div class="a-body"><p class="lead">What could workplace technology make possible if more minds helped shape it? At the Davos Neurodiversity Summit, that question becomes part of the experience itself.</p><p>As a living laboratory, the Summit will give every participant access to personalized technology and supports to help adapt their experience and environment to their needs. An interactive innovation exhibition and guided design lab extend that exploration: browse research-informed displays, share your perspective, and imagine features you wish existed.</p><p>Together, executives, designers, researchers, and people with lived experience will question the assumptions built into the working day—and explore how different needs and strengths can inspire better design. Participate in your own way, and consider what these experiences could mean for your organization. Come with a challenge. Leave with a possibility you might never have imagined on your own.</p></div>
           </details>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Innovation Spotlight: Strength-Based Apprenticeships and the Future of Meaningful Work</span><span class="tag">Spotlight</span></div><p class="a-desc">Neuroaffirming learning, earning, and personalized support, with a companion Alpine workshop to follow during the Summit.</p></div></div>
-          <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Culture Presentation &amp; Fireside Chat</span><span class="tag">Partner</span></div><p class="a-desc">With a major technology partner, to be revealed soon.</p><p class="a-desc a-tba">Title and speakers to be announced.</p></div></div>
+          <details class="agenda-item" id="s-culture-as-an-architecture">
+            <summary>
+              <span class="slot-mark" aria-hidden="true"></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">Culture as an Architecture</span><span class="tag">Partner</span></div>
+                <p class="a-sub">When High-Reliability Engineering Meets the Human Being</p>
+                <p class="a-meta">Culture presentation &amp; fireside chat with Motorola Solutions</p><p class="a-meta">Kenneth McKinney, Systems Architect</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">What if the friction people experience at work is a signal about the system, not a flaw in the person?</p><p>Human organizations are complex systems, where outcomes are shaped by how people and their environments interact rather than by isolated individual traits. Drawing on the High-Reliability Organization (HRO) principles behind Motorola Solutions’ mission-critical public safety networks, Systems Architect Kenneth McKinney shows how the same engineering discipline can be applied to the way organizations are built for people.</p><p>Speaking from his own experience as a neurodivergent leader with ADHD and Bipolar 1, Kenneth makes the case for moving from case-by-case accommodation to resilience by design: built-in team failover, transparent documentation, and clear guardrails with real autonomy inside them. For executives, the takeaway is practical: systems designed for the hardest operating conditions work better for everyone.</p><div class="a-people" data-people="mckinney"></div></div>
+          </details>
           <details class="agenda-item" id="s-who-gets-to-shape-what-comes-next">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
                 <div class="a-title-row"><span class="a-title">Who Gets to Shape What Comes Next?</span><span class="tag">Conversation</span></div>
                 <p class="a-sub">An intergenerational conversation on mental health, enterprise, and opportunity in the age of AI</p>
-                <p class="a-meta">Moderated by members of the World Economic Forum’s Global Shapers Community</p><p class="a-meta">Panelists to be announced</p>
+                <p class="a-meta">Moderated by Serena Lee, World Economic Forum Global Shaper</p><p class="a-meta">With Dr. Sean E. Snyder, The Baker Center for Children and Families · More panelists to be announced</p>
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">If technology expands what is possible, why do so many people still struggle to find a way in?</p><p>Access to mental health support, the chance to build a business, and a voice in decisions can determine whether someone’s potential has room to grow. This intergenerational conversation brings Global Shapers and experienced leaders together to explore how AI, investment, and social innovation could open those doors—and what it takes to earn the trust of the people they are intended to serve.</p><p>The discussion asks what different generations can learn from one another about well-being, ambition, and the systems we inherit. For executives, it offers a practical challenge: how can your organization help widen access to care, enterprise, and meaningful work while giving people a greater say in shaping them? The next generation will inherit today’s decisions. What could change if generations made them together?</p></div>
+            <div class="a-body"><p class="lead">If technology expands what is possible, why do so many people still struggle to find a way in?</p><p>Access to mental health support, the chance to build a business, and a voice in decisions can determine whether someone’s potential has room to grow. This intergenerational conversation brings Global Shapers and experienced leaders together to explore how AI, investment, and social innovation could open those doors—and what it takes to earn the trust of the people they are intended to serve.</p><p>The discussion asks what different generations can learn from one another about well-being, ambition, and the systems we inherit. For executives, it offers a practical challenge: how can your organization help widen access to care, enterprise, and meaningful work while giving people a greater say in shaping them? The next generation will inherit today’s decisions. What could change if generations made them together?</p><div class="a-people" data-people="snyder,lee:mod"></div></div>
           </details>
           <details class="agenda-item" id="s-leading-with-humanity-in-the-age-of-ai">
             <summary>
@@ -711,11 +737,11 @@
               <div>
                 <div class="a-title-row"><span class="a-title">Protecting Every Mind: The Next Frontier of Corporate Trust</span><span class="tag gold">Dinner &amp; Fireside</span></div>
                 <p class="a-sub">Neural Data, Human Agency, and Leadership in the Intelligent Age</p>
-                <p class="a-meta">Stephen Damianos, NeuroRights Foundation</p><p class="a-meta">Moderated by Dr. Maureen Dunne</p>
+                <p class="a-meta">Stephen Damianos, Neurorights Foundation</p><p class="a-meta">Moderated by Dr. Maureen Dunne</p>
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">Business leaders are asking what AI can do. A more intimate question is emerging: what happens when technology draws on data from the human brain?</p><p>Over dinner, join Stephen Damianos of the NeuroRights Foundation and cognitive scientist and moderator Dr. Maureen Dunne for a keynote fireside conversation at the intersection of neurotechnology, cognitive diversity, and corporate responsibility. Drawing on <em>Safeguarding Brain Data</em>, this discussion brings neural data privacy into dialogue with the science of how differently people think, perceive, and process information.</p><p>Explore the choices leaders face as innovation tests the boundaries of consent, privacy, and human agency—and why safeguards built around an assumed “average” mind may fall short. Who gets to define those boundaries, whose minds might be overlooked, and what should CEOs be asking before these technologies enter their products and workplaces?</p><div class="a-people" data-people="damianos,dunne:mod"></div></div>
+            <div class="a-body"><p class="lead">Business leaders are asking what AI can do. A more intimate question is emerging: what happens when technology draws on data from the human brain?</p><p>Over dinner, join Stephen Damianos of the Neurorights Foundation and cognitive scientist and moderator Dr. Maureen Dunne for a keynote fireside conversation at the intersection of neurotechnology, cognitive diversity, and corporate responsibility. Drawing on <em>Safeguarding Brain Data</em>, this discussion brings neural data privacy into dialogue with the science of how differently people think, perceive, and process information.</p><p>Explore the choices leaders face as innovation tests the boundaries of consent, privacy, and human agency—and why safeguards built around an assumed “average” mind may fall short. Who gets to define those boundaries, whose minds might be overlooked, and what should CEOs be asking before these technologies enter their products and workplaces?</p><div class="a-people" data-people="damianos,dunne:mod"></div></div>
           </details>
           <div class="day-note">
             <p class="dn-title">Experience the Summit on your terms.</p>
@@ -741,7 +767,19 @@
             <h2>Retreat, Workshops &amp; Awards</h2>
             <p>The retreat continues with deeper work by day, then an evening celebrating the people advancing a future in which all kinds of minds are valued.</p>
           </div>
-          <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Continued Alpine Retreat and In-Depth Workshops</span><span class="tag">Workshops</span></div><p class="a-desc">The retreat experience continues in Davos with opportunities to explore emerging ideas more deeply, build peer connections, and translate shared insights into action.</p><p class="a-desc">Professional learning credits available for the workshop and retreat days. Details to follow.</p><p class="a-desc a-tba">Sessions, facilitators, and times to be announced.</p></div></div>
+          <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Continued Alpine Retreat and In-Depth Workshops</span><span class="tag">Workshops</span></div><p class="a-desc">The retreat experience continues in Davos with opportunities to explore emerging ideas more deeply, build peer connections, and translate shared insights into action.</p><p class="a-desc">Professional learning credits available for the workshop and retreat days. Details to follow.</p><p class="a-desc a-tba">More sessions, facilitators, and times to be announced.</p></div></div>
+          <details class="agenda-item" id="s-same-message-different-signal">
+            <summary>
+              <span class="slot-mark" aria-hidden="true"></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">Same Message, Different Signal</span><span class="tag">Workshop</span></div>
+                <p class="a-sub">An interactive workshop on understanding each other across every kind of mind</p>
+                <p class="a-meta">Led by Rudy Pilotto and Kenneth McKinney</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">Why does a message that’s perfectly clear to one person land completely differently for another?</p><p>Same Message, Different Signal is an interactive workshop that helps everyone at work understand each other better, whatever kind of mind they bring. Using the Shannon–Weaver model of communication, participants learn to spot exactly where a message breaks down. Drawing on current research into the “double empathy problem,” autism, and ADHD, the session shows that most misunderstandings between neurotypical and neurodivergent colleagues are a two-way mismatch, not anyone’s fault, so fixing them is a shared job.</p><p>Through puzzles, table activities, and short role-plays, people practise saying what they mean, checking what they heard, cutting out noise, and choosing the right channel for the message.</p><div class="a-people" data-people="pilotto,mckinney"></div></div>
+          </details>
           <details class="agenda-item" id="s-awards-dinner-and-ceremony">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
@@ -812,6 +850,7 @@
     <div id="pmPhoto"></div>
     <p class="modal-name" id="pmName"></p>
     <p class="modal-title" id="pmTitle"></p>
+    <a class="modal-bio" id="pmBio" href="speakers.html" hidden>Read full bio &rarr;</a>
   </div>
 </div>
 
@@ -945,7 +984,7 @@
   // Speaker headshots: hover shows the name, click opens a card with name + title.
   (function(){
     var SPEAKERS = window.DNS_SPEAKERS || {};
-    function initials(n){ return n.replace(/^Dr\.\s+/,'').split(/\s+/).map(function(w){return w[0];}).slice(0,2).join(''); }
+    function initials(n){ return n.replace(/^Dr\.\s+/,'').split(/\s+/).filter(function(w){return !/^[A-Z]\.$/.test(w);}).map(function(w){return w[0];}).slice(0,2).join(''); }
     function face(p, cls, lazy){
       if (p.img){ var im=document.createElement('img'); im.className=cls; im.src=p.img; im.alt=''; if(lazy) im.loading='lazy'; return im; }
       var d=document.createElement('span'); d.className=cls; d.setAttribute('aria-hidden','true'); d.textContent=initials(p.name); return d;
@@ -955,7 +994,7 @@
       var p=SPEAKERS[key]; if(!p) return; lastBtn=btn;
       var slot=document.getElementById('pmPhoto'); slot.innerHTML=''; slot.appendChild(face(p,'modal-photo',false));
       document.getElementById('pmName').textContent=p.name;
-      document.getElementById('pmTitle').textContent=p.title||'';
+      document.getElementById('pmTitle').textContent=p.title||''; var bl=document.getElementById('pmBio'); if(p.bio&&p.bio.length){ bl.href='speakers.html#'+key; bl.hidden=false; } else { bl.hidden=true; }
       modal.classList.add('is-open'); document.getElementById('pmClose').focus();
     }
     function close(){ if(!modal.classList.contains('is-open')) return; modal.classList.remove('is-open'); if(lastBtn) lastBtn.focus(); }

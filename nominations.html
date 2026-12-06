@@ -433,7 +433,13 @@
       </div>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
-        <a href="agenda.html">Agenda</a>
+        <div class="nav-drop" id="dropAgenda">
+          <button class="drop-toggle">Agenda <span class="caret">▾</span></button>
+          <div class="drop-panel">
+            <a href="agenda.html">Agenda at a Glance</a>
+            <a href="speakers.html">Confirmed Speakers</a>
+          </div>
+        </div>
         <div class="nav-drop" id="dropNew">
           <button class="drop-toggle">What's New <span class="caret">▾</span></button>
           <div class="drop-panel">
@@ -484,7 +490,13 @@
     <div class="cm-stem"></div>
     <div class="cm-grid">
 
-      <a class="cm-leaf" href="agenda.html"><span class="cm-dot"></span>Agenda</a>
+      <div class="cm-cluster">
+        <div class="cm-cluster-label"><span class="cm-dot-lg"></span>Agenda</div>
+        <div class="cm-children">
+          <a href="agenda.html">Agenda at a Glance</a>
+          <a href="speakers.html">Confirmed Speakers</a>
+        </div>
+      </div>
       <div class="cm-cluster">
         <div class="cm-cluster-label"><span class="cm-dot-lg"></span>What's New</div>
         <div class="cm-children">
