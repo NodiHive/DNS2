@@ -139,6 +139,17 @@ window.DNS_SPEAKERS = {
   ],
   "sessions": []
  },
+ "higgs": {
+  "name": "Matthew Higgs",
+  "sort": "Higgs",
+  "title": "Global Vice President, Service Design, Randstad Enterprise",
+  "img": "spk-matthew-higgs.jpg",
+  "bio": [
+   "Matthew Higgs designs global permanent workforce solutions at Randstad Enterprise, connecting client needs with operational delivery through scalable recruitment process outsourcing models. He leads Randstad’s partnership with Made By Dyslexia, working to integrate neurodiverse talent strategies into executive hiring and succession planning, with initiatives including the Dyslexic Thinking Workplace Navigator and Playbook. Drawing on product management, product marketing, and talent acquisition, he advises executive teams on recruitment models, early careers, technology, and talent as a competitive advantage."
+  ],
+  "virtual": true,
+  "sessions": []
+ },
  "idle": {
   "name": "Ben Idle",
   "sort": "Idle",
@@ -257,6 +268,17 @@ window.DNS_SPEAKERS = {
   "virtual": true,
   "sessions": []
  },
+ "oladimeji": {
+  "name": "Layla Oladimeji",
+  "sort": "Oladimeji",
+  "title": "SVP Governance Manager, Citi",
+  "img": "spk-layla-oladimeji.jpg",
+  "bio": [
+   "Layla Oladimeji works in enterprise governance and decision intelligence at Citi, where she strengthens governance frameworks, committee effectiveness, oversight, and decision-making across a global financial institution. Her work connects business, risk, compliance, and COO functions, using governance reviews, management information, and technology to improve accountability and regulatory readiness. Before Citi, she held audit roles at Deutsche Bank and a compliance monitoring role at MUFG. Her areas of focus include board and executive effectiveness, strategic risk, AI, and institutional judgment."
+  ],
+  "virtual": true,
+  "sessions": []
+ },
  "parsa": {
   "name": "Aashna Parsa",
   "sort": "Parsa",
@@ -295,6 +317,17 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "reading": {
+  "name": "Hannah Reading",
+  "sort": "Reading",
+  "title": "Technical Analyst, Shell",
+  "img": "spk-hannah-reading.jpg",
+  "bio": [
+   "Hannah Reading is a Technical Analyst at Shell, where she has worked on ABAP development in the Downstream business, supporting projects in financial support services and procurement. She previously trained and worked as an IT consultant through FDM Group. She studied business management and IT at the University of Hertfordshire, including an Erasmus year studying computer science at Universidad Complutense de Madrid, and her interests include database design, computing, and languages."
+  ],
+  "virtual": true,
+  "sessions": []
  },
  "regan": {
   "name": "Hillary Regan",
@@ -370,11 +403,11 @@ window.DNS_SPEAKERS = {
  "tsoupikova": {
   "name": "Daria Tsoupikova",
   "sort": "Tsoupikova",
-  "title": "Professor of Digital Media Design, University of Illinois Chicago",
+  "title": "Professor, School of Design & EVL; Founder, CS+Design Program, University of Illinois Chicago",
   "img": "spk-daria-tsoupikova.jpg",
   "bio": [
-   "Daria Tsoupikova is a Professor of Digital Media Design in the School of Design at the University of Illinois Chicago, where she is co-founder and design chair of the Computer Science + Design bachelor’s program and a faculty member of the Electronic Visualization Laboratory (EVL).",
-   "Working at the crossroads of artistic and technological innovation, she explores the potential of new media and interactivity through virtual reality art, and her work has been exhibited and published by ACM SIGGRAPH, IEEE VR, VIS, and ISEA, among others. Her collaborations include more than a decade of work with the Shirley Ryan AbilityLab on multi-user virtual reality therapy for hand rehabilitation after stroke."
+   "Daria Tsoupikova is a Professor in the School of Design and the Electronic Visualization Laboratory (EVL) and the founder of the Computer Science+Design (CS+DES) program at the University of Illinois Chicago. Her creative practice bridges design of virtual reality (VR), interactive applications, data visualizations, creative coding, and design with media technologies to advance creative expression. She is a second-wave VR artist, designer, and researcher with over two decades of experience advancing creative applications for immersive technologies and networked, multi-user tele-immersive exhibitions for large-scale VR projection systems, including the Cave Automatic Virtual Environment (CAVE) and CAVE2.",
+   "Her research projects explore how creative solutions can augment rehabilitation for stroke survivors, neuroinclusive education, interdisciplinary collaboration, immersive storytelling, performance, and cultural heritage to advance social change. A former Fulbright Scholar, she partnered with the Arms + Hands Lab at the Shirley Ryan AbilityLab (SRAL), formerly the Rehabilitation Institute of Chicago (RIC), and led the design of two generations of multi-user virtual environments for post-stroke hand rehabilitation over 20 years. Her work brings together art, design, VR, and computing to create meaningful, accessible, and engaging experiences at the intersection of healthcare, creative expression, and human potential. Tsoupikova’s work has been exhibited and published by ACM SIGGRAPH, ART on THE MART, MCA, IEEE VR, IEEE VIS, IEEE CG&A, ISEA, Springer, Leonardo, and MIT Press, and funded by the NSF, NEA, DOE, National Institute on Disability and Rehabilitation Research (NIDRR), Argonne National Laboratory, Department of Energy, and the Department of Education."
   ],
   "sessions": [
    {
@@ -385,5 +418,27 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "ventura": {
+  "name": "Lisa Ventura MBE",
+  "sort": "Ventura",
+  "title": "Chief Executive & Founder, AI and Cyber Security Association",
+  "img": "spk-lisa-ventura.jpg",
+  "bio": [
+   "Lisa Ventura MBE is a cybersecurity, AI, cyberpsychology, and neurodiversity specialist, as well as a journalist and speaker. She founded the AI and Cyber Security Association, a membership and trade body focused on the intersection of AI and cybersecurity, and serves as President of the UK Chapter of the Global Council for Responsible AI. Her work emphasizes the human aspects of security, awareness of cyber threats, and stronger professional communities. She was awarded an MBE for services to cybersecurity and diversity and inclusion, and is a Fellow of the Chartered Institute of Information Security."
+  ],
+  "virtual": true,
+  "sessions": []
+ },
+ "zhumabayeva": {
+  "name": "Dayana Zhumabayeva",
+  "sort": "Zhumabayeva",
+  "title": "Co-founder, Hi, ADHD",
+  "img": "spk-dayana-zhumabayeva.jpg",
+  "bio": [
+   "Dayana Zhumabayeva co-founded Hi, ADHD, a nonprofit initiative promoting ADHD awareness and support through campaigns for schools and youth centers, leading a ten-person team and youth mental health activities with UNICEF and Astana Medical University. She has spoken at a UNICEF subregional conference and was featured in a UNICEF article on ADHD reform in Kazakhstan. She studies International Politics and Government at Bocconi University, previously co-founded QulpynAI, a Kazakh-language AI translation venture, and is a member of the Davos Neurodiversity Summit’s 2026 Leadership Wall."
+  ],
+  "virtual": true,
+  "sessions": []
  }
 };
