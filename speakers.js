@@ -265,7 +265,7 @@ window.DNS_SPEAKERS = {
  "mckinney": {
   "name": "Kenneth McKinney",
   "sort": "McKinney",
-  "title": "Systems Architect, Motorola Solutions",
+  "title": "Co-President, People with Disabilities + Allies Business Council, and Systems Architect, Motorola Solutions",
   "img": "spk-kenneth-mckinney.jpg",
   "bio": [
    "Kenneth McKinney is a Systems Architect at Motorola Solutions, where he engineers service readiness and operational resilience for 24x7, 99.99% availability cloud public safety networks. Drawing on High-Reliability Organization (HRO) engineering principles, his work ensures mission-critical communications withstand extreme operational stress without service degradation.",
