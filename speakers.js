@@ -29,6 +29,24 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "allen": {
+  "name": "Laura Allen",
+  "sort": "Allen",
+  "title": "Director, Products for All, Google",
+  "img": "spk-laura-allen.jpg",
+  "bio": [
+   "Laura Allen is Director of Products for All at Google. Her previous Google roles include Director of Accessibility and Disability Innovation, Head of Strategy and Programs for Accessibility and Disability Inclusion, and senior program management for Chrome and Chrome OS accessibility, alongside global employee resource group leadership. She chairs the board of Teach Access, which connects education, industry, and disability organizations around digital accessibility skills, and previously served on the board of LightHouse for the Blind and Visually Impaired."
+  ],
+  "sessions": [
+   {
+    "title": "Using AI to Build Neurodivergent-Friendly Products",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
+    "role": ""
+   }
+  ]
+ },
  "barnett": {
   "name": "Neil Barnett",
   "sort": "Barnett",
@@ -101,6 +119,24 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "chung": {
+  "name": "Nathan Chung",
+  "sort": "Chung",
+  "title": "Cybersecurity & Security Risk Management; GRC Specialist",
+  "img": "spk-nathan-chung.jpg",
+  "bio": [
+   "Nathan Chung is a cybersecurity professional focused on security risk management and governance, risk, and compliance (GRC), with engineering experience in AI governance and large language model security. He founded the Women in Cybersecurity Neurodiversity Affiliate and speaks on neurodiversity in technology, including at CES. He is a founding member and ambassador of the Colorado Neurodiversity Chamber of Commerce and a Certified AI Security Professional."
+  ],
+  "sessions": [
+   {
+    "title": "Cyber Risks, AI and Neurodiversity",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-cyber-risks-ai-and-neurodiversity",
+    "role": ""
+   }
+  ]
+ },
  "co": {
   "name": "Jean Co",
   "sort": "Co",
@@ -122,7 +158,7 @@ window.DNS_SPEAKERS = {
  "damianos": {
   "name": "Stephen Damianos",
   "sort": "Damianos",
-  "title": "Executive Director, Neurorights Foundation",
+  "title": "Executive Director, Neurorights Foundation, and Fellow, Harvard Kennedy School of Public Policy",
   "img": "spk-stephen-damianos.jpg",
   "bio": [
    "Stephen Damianos is a scholar and practitioner working at the intersection of public policy, ethics, and technology governance. He is Executive Director of the Neurorights Foundation, where he leads global efforts to harness neurotechnologies for social good and protect against their misuse. His work spans research, policy development, and advocacy, in close collaboration with governments, multilateral institutions, industry leaders, and policymakers around the world. His research has been featured on the front page of the New York Times, and led to briefings at the White House, the National Security Council, the U.S. State Department, and the United Nations.",
@@ -137,6 +173,16 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "edwards": {
+  "name": "Rob Edwards",
+  "sort": "Edwards",
+  "title": "CEO, Neurodiversity & Entrepreneurship Association",
+  "img": "spk-rob-edwards.jpg",
+  "bio": [
+   "Rob Edwards leads the Neurodiversity and Entrepreneurship Association, bringing together academic researchers, entrepreneurs, business leaders, and policymakers interested in the intersection of neurodiversity and enterprise. His background spans academic publishing, conference direction, membership organizations, and enterprise education; he has directed the International Enterprise Educators Conference and served as vice president of the John Cracknell Youth Enterprise Bank. He holds an MBA from the University of Bradford."
+  ],
+  "sessions": []
  },
  "cschwallie": {
   "name": "Cathy Schwallie Farmer",
@@ -384,6 +430,42 @@ window.DNS_SPEAKERS = {
     "when": "Thu · Jan 21",
     "id": "s-same-message-different-signal",
     "role": ""
+   }
+  ]
+ },
+ "polkgreen": {
+  "name": "Evelyn Polk Green",
+  "sort": "Polk Green",
+  "title": "Educator, Advocate & Consultant; Former President, ADDA and CHADD",
+  "img": "spk-evelyn-polk-green.jpg",
+  "bio": [
+   "Evelyn Polk Green is an educator, ADHD advocate, and consultant who remains active in speaking, mentoring, and training following her retirement from Chicago Public Schools. She has served as president of both the Attention Deficit Disorder Association (ADDA) and the CHADD national board. Her work focuses on mental health services, stigma reduction, family perspectives, and practical support for educators, service providers, and families. She previously directed STARNET Region V, leading professional development, family support, technical assistance, and partnerships, and brings experience in organizational leadership, board development, and ADHD in minority communities."
+  ],
+  "sessions": [
+   {
+    "title": "Neurodiversity, Education and Innovation",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-neurodiversity-education-and-innovation",
+    "role": ""
+   }
+  ]
+ },
+ "rakhiba": {
+  "name": "Shabnam Rakhiba J.",
+  "sort": "Rakhiba",
+  "title": "Founder, Chronic Wellness Lounge; Wellness Coach & Author",
+  "img": "spk-shabnam-rakhiba.jpg",
+  "bio": [
+   "Shabnam Rakhiba J. founded Chronic Wellness Lounge, where she supports women navigating disability, chronic illness, and pain through coaching, workshops, and community resources. Her approach brings together psychology, trauma-informed coaching, practical strategies, and nutrition support. A CPCAB-qualified life coach and co-author of Learning Through Pain, she also works as a Health and Wellbeing Facilitator for Families Connect and brings experience in community wellbeing programs and disability coaching and mentoring."
+  ],
+  "sessions": [
+   {
+    "title": "Holistic Wellbeing in the Intelligence Age",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-holistic-wellbeing-in-the-intelligence-age",
+    "role": "Moderator"
    }
   ]
  },
