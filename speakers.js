@@ -174,16 +174,6 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
- "edwards": {
-  "name": "Rob Edwards",
-  "sort": "Edwards",
-  "title": "CEO, Neurodiversity & Entrepreneurship Association",
-  "img": "spk-rob-edwards.jpg",
-  "bio": [
-   "Rob Edwards leads the Neurodiversity and Entrepreneurship Association, bringing together academic researchers, entrepreneurs, business leaders, and policymakers interested in the intersection of neurodiversity and enterprise. His background spans academic publishing, conference direction, membership organizations, and enterprise education; he has directed the International Enterprise Educators Conference and served as vice president of the John Cracknell Youth Enterprise Bank. He holds an MBA from the University of Bradford."
-  ],
-  "sessions": []
- },
  "cschwallie": {
   "name": "Cathy Schwallie Farmer",
   "sort": "Farmer",
@@ -250,6 +240,24 @@ window.DNS_SPEAKERS = {
     "when": "Tue · Jan 19",
     "id": "s-beyond-the-mask",
     "role": ""
+   }
+  ]
+ },
+ "justus": {
+  "name": "Frank Justus",
+  "sort": "Justus",
+  "title": "Global Accessibility & BRG Maturity Lead, Bayer; Global Co-Lead, BRG ENABLE",
+  "img": "spk-frank-justus.jpg",
+  "bio": [
+   "Frank Justus leads global accessibility and business resource group maturity at Bayer and co-leads ENABLE, Bayer’s global business resource group for disability inclusion. His background is in the self-care industry, with experience in business planning, product supply, medical devices, strategic planning, forecasting, and cross-functional team leadership. His work combines program and project management with efforts to improve accessibility across buildings, digital tools, and workplaces, coordinating across functions, teams, and accessibility partners."
+  ],
+  "sessions": [
+   {
+    "title": "Using AI to Build Neurodivergent-Friendly Products",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
+    "role": "Moderator"
    }
   ]
  },
