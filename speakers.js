@@ -37,8 +37,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Neil Barnett is Microsoft’s Chief Accessibility Officer, working at the intersection of technology, business, and society, where relationships and clear strategy are key to solving complex accessibility challenges. He is a co-founder of the Neurodiversity @ Work Employer Roundtable and a board member of Lime Connect. His work includes Microsoft’s neurodiversity hiring program and practical resources for jobseekers with disabilities."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Using AI to Build Neurodivergent-Friendly Products",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
+    "role": ""
+   }
+  ]
  },
  "bhaijee": {
   "name": "Rukasana Bhaijee",
@@ -48,8 +55,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Rukasana Bhaijee is a people and culture leader with more than 15 years of HR and talent experience across media, technology, professional services, and higher education. As Global Head of Diversity and Inclusion at the Financial Times, she leads the evolution of its inclusion strategy and works with leaders on accountability for progress. She previously led the EMEA technology business DEI agenda at Google and worked as a management consultant at EY. Her interests include responsible AI and data-informed talent strategy."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "B/ERGs and Their Role in Supporting the AI Impact on Staff",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-bergs-and-the-ai-impact-on-staff",
+    "role": "Moderator"
+   }
+  ]
  },
  "carroll": {
   "name": "Elaine Carroll",
@@ -59,8 +73,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Elaine Carroll led Google’s Disability Alliance employee resource group at the EMEA regional level for six years, alongside her work as a program manager at Google. She now runs an independent coaching practice supporting people through life and career challenges, with a particular focus on disabled and neurodivergent clients. A PurpleSpace Ambassador, conference speaker, and disability inclusion advocate, she also offers disability awareness training and support for accessible events."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Holistic Wellbeing in the Intelligence Age",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-holistic-wellbeing-in-the-intelligence-age",
+    "role": ""
+   }
+  ]
  },
  "chan": {
   "name": "Ava Chan",
@@ -70,8 +91,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Ava Chan founded Neurodiversity Hong Kong in 2021 and leads programs that connect neurotypical and neurodiverse communities, including events, recreational programs, and training for Hong Kong’s special educational needs community, such as barista and calligraphy programs. She studies neuroscience and political science at Barnard College, is a Jockey Club Scholarship recipient, and has spoken at Hong Kong SDG and autism events."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Passing the Torch, Expanding the Table",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-passing-the-torch-expanding-the-table",
+    "role": ""
+   }
+  ]
  },
  "co": {
   "name": "Jean Co",
@@ -81,8 +109,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Jean Co is Associate Director, Technical Capability Business Engagement at MSD Czech Republic and a Global Co-Lead of the company’s capABILITY Network. Her earlier MSD roles include diversity and inclusion leadership, project management, customer master data management, and leading the Czech capABILITY chapter. Before MSD, she worked at Novartis and SITA and founded Bright Stars Preschool in Indonesia. She describes herself as a changemaker and innovator, with a focus on capability building, business engagement, and change management."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "B/ERGs and Their Role in Supporting the AI Impact on Staff",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-bergs-and-the-ai-impact-on-staff",
+    "role": ""
+   }
+  ]
  },
  "damianos": {
   "name": "Stephen Damianos",
@@ -137,7 +172,15 @@ window.DNS_SPEAKERS = {
    "Dr. Lawrence Fung, MD, PhD, is a physician-scientist specializing in autism and neurodiversity and an Associate Professor of Psychiatry and Behavioral Sciences at Stanford University. He directs the Stanford Neurodiversity Project, which works to uncover the strengths of neurodivergent people and help put their talents to work across society, as well as Stanford’s Neurodiversity Clinic and the Fung Lab.",
    "His research ranges from multimodal neuroimaging studies of autism to new, strengths-based conceptualizations of neurodiversity and their application in clinical, educational, and employment settings. He completed his general psychiatry residency, child and adolescent psychiatry fellowship, and postdoctoral research fellowship at Stanford, and holds a PhD in chemical engineering from Cornell University and an MD from George Washington University."
   ],
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Neuroaffirming Health Care and Mental Health",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-neuroaffirming-health-care-and-mental-health",
+    "role": ""
+   }
+  ]
  },
  "higgs": {
   "name": "Matthew Higgs",
@@ -147,7 +190,6 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Matthew Higgs designs global permanent workforce solutions at Randstad Enterprise, connecting client needs with operational delivery through scalable recruitment process outsourcing models. He leads Randstad’s partnership with Made By Dyslexia, working to integrate neurodiverse talent strategies into executive hiring and succession planning, with initiatives including the Dyslexic Thinking Workplace Navigator and Playbook. Drawing on product management, product marketing, and talent acquisition, he advises executive teams on recruitment models, early careers, technology, and talent as a competitive advantage."
   ],
-  "virtual": true,
   "sessions": []
  },
  "idle": {
@@ -254,8 +296,22 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Jonathan Mok is a neuroinclusion consultant, TEDx speaker, and UK Chartered Manager based in Hong Kong. Through his company, he provides tailored neurodiversity training and coaching for organizations and leaders, with clients including L’Oréal Paris, BNP Paribas, Generali, Cooley, and Logitech. He is also Community Manager and DEI Lead at Dream Impact, serves on the Talos Foundation working board, and provides ADHD coaching."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "The Missing Middle",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-the-missing-middle",
+    "role": "Moderator"
+   },
+   {
+    "title": "Passing the Torch, Expanding the Table",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-passing-the-torch-expanding-the-table",
+    "role": "Moderator"
+   }
+  ]
  },
  "montecino": {
   "name": "Natalie Montecino",
@@ -265,7 +321,6 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Natalie Montecino leads the Climate Democracy Initiative, overseeing strategy, fundraising, partnerships, and programs that connect climate governance with civic participation. She is an instructor with Stanford’s Program on International and Cross-Cultural Education, including its e-Minamata and e-Entrepreneurship Japan programs, and a non-resident fellow at the Cornell Center on Democracy. A World Economic Forum Global Shaper and 2026 Colorado Governor’s Fellow, her work brings together policy, education, technology, entrepreneurship, and international collaboration."
   ],
-  "virtual": true,
   "sessions": []
  },
  "oladimeji": {
@@ -276,8 +331,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Layla Oladimeji works in enterprise governance and decision intelligence at Citi, where she strengthens governance frameworks, committee effectiveness, oversight, and decision-making across a global financial institution. Her work connects business, risk, compliance, and COO functions, using governance reviews, management information, and technology to improve accountability and regulatory readiness. Before Citi, she held audit roles at Deutsche Bank and a compliance monitoring role at MUFG. Her areas of focus include board and executive effectiveness, strategic risk, AI, and institutional judgment."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "B/ERGs and Their Role in Supporting the AI Impact on Staff",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-bergs-and-the-ai-impact-on-staff",
+    "role": ""
+   }
+  ]
  },
  "parsa": {
   "name": "Aashna Parsa",
@@ -287,7 +349,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Aashna Parsa is the founder and president of Youth for Neurodiversity, a California-based, youth-led nonprofit that promotes a strengths-based model of neurodiversity and builds allyship between neurodivergent and neurotypical young people. She developed Ally in Training™, a gamified app that helps young people build allyship and self-advocacy skills, and has given policy testimony on neurodiversity and disability inclusion at the International Youth Conference. She is a Davidson Young Scholar."
   ],
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Passing the Torch, Expanding the Table",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-passing-the-torch-expanding-the-table",
+    "role": ""
+   }
+  ]
  },
  "patnoe": {
   "name": "Christopher Patnoe",
@@ -297,7 +367,6 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Christopher Patnoe leads accessibility and disability innovation across EMEA at Google, working with product, engineering, design, and partnership teams to make technology usable in everyday life. His work includes building Google’s Accessibility Discovery Centres, where visitors experience assistive technologies and accessible design first-hand. He advises ATscale and Open Inclusion and has worked on immersive captions with the World Wide Web Consortium. Before Google, he developed and shipped products at Apple, Sony Ericsson, and Disney across video, mobile, gaming, and augmented reality."
   ],
-  "virtual": true,
   "sessions": []
  },
  "pilotto": {
@@ -321,13 +390,20 @@ window.DNS_SPEAKERS = {
  "reading": {
   "name": "Hannah Reading",
   "sort": "Reading",
-  "title": "Technical Analyst, Shell",
+  "title": "Software Engineer, Shell",
   "img": "spk-hannah-reading.jpg",
   "bio": [
-   "Hannah Reading is a Technical Analyst at Shell, where she has worked on ABAP development in the Downstream business, supporting projects in financial support services and procurement. She previously trained and worked as an IT consultant through FDM Group. She studied business management and IT at the University of Hertfordshire, including an Erasmus year studying computer science at Universidad Complutense de Madrid, and her interests include database design, computing, and languages."
+   "Hannah Reading is a software engineer at Shell, where she has worked on ABAP development in the Downstream business, supporting projects in financial support services and procurement. She previously trained and worked as an IT consultant through FDM Group. She studied business management and IT at the University of Hertfordshire, including an Erasmus year studying computer science at Universidad Complutense de Madrid, and her interests include database design, computing, and languages."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "B/ERGs and Their Role in Supporting the AI Impact on Staff",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-bergs-and-the-ai-impact-on-staff",
+    "role": ""
+   }
+  ]
  },
  "regan": {
   "name": "Hillary Regan",
@@ -337,8 +413,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Hillary Regan combines a long scientific career at Merck with global leadership of its capABILITY Network. She is Director/Principal Scientist in preclinical development and nonclinical drug safety operations, and Merck’s Global Neurodiversity Integration Lead, having previously served as capABILITY Network Global Co-Lead. Her work spans training strategy, compliance, organizational readiness, operational effectiveness, and responsible AI adoption, connecting scientific operations with workplace learning and accessibility. Earlier scientific roles covered cardiovascular, renal, stroke, neurodegeneration, and safety pharmacology research."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Holistic Wellbeing in the Intelligence Age",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-holistic-wellbeing-in-the-intelligence-age",
+    "role": ""
+   }
+  ]
  },
  "sargent": {
   "name": "Kay Sargent",
@@ -358,7 +441,7 @@ window.DNS_SPEAKERS = {
  "mschwallie": {
   "name": "Michael Schwallie",
   "sort": "Schwallie",
-  "title": "Self-Advocate",
+  "title": "Self-Advocate; Employee, Wawa",
   "img": "spk-michael-schwallie.jpg",
   "sessions": [
    {
@@ -378,8 +461,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Philippe Séjalon leads INGAGE, a Zurich-based company developing content marketing and digital learning solutions for insurance and banking, including gamified platforms, simulators, and technology-enabled professional education. He is also a journalist and interviewer covering AI, cybersecurity, emerging technologies, insurance, and risk management through The World of Risks in the AI Era. He holds additional leadership roles at Belinguo and Global Citizen, completed INSEAD’s executive management program, and contributed to the Horizon Europe RAISE startup ecosystem project."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Cyber Risks, AI and Neurodiversity",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-cyber-risks-ai-and-neurodiversity",
+    "role": "Moderator"
+   }
+  ]
  },
  "snyder": {
   "name": "Dr. Sean E. Snyder",
@@ -427,8 +517,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Lisa Ventura MBE is a cybersecurity, AI, cyberpsychology, and neurodiversity specialist, as well as a journalist and speaker. She founded the AI and Cyber Security Association, a membership and trade body focused on the intersection of AI and cybersecurity, and serves as President of the UK Chapter of the Global Council for Responsible AI. Her work emphasizes the human aspects of security, awareness of cyber threats, and stronger professional communities. She was awarded an MBE for services to cybersecurity and diversity and inclusion, and is a Fellow of the Chartered Institute of Information Security."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Cyber Risks, AI and Neurodiversity",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-cyber-risks-ai-and-neurodiversity",
+    "role": ""
+   }
+  ]
  },
  "zhumabayeva": {
   "name": "Dayana Zhumabayeva",
@@ -438,7 +535,14 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Dayana Zhumabayeva co-founded Hi, ADHD, a nonprofit initiative promoting ADHD awareness and support through campaigns for schools and youth centers, leading a ten-person team and youth mental health activities with UNICEF and Astana Medical University. She has spoken at a UNICEF subregional conference and was featured in a UNICEF article on ADHD reform in Kazakhstan. She studies International Politics and Government at Bocconi University, previously co-founded QulpynAI, a Kazakh-language AI translation venture, and is a member of the Davos Neurodiversity Summit’s 2026 Leadership Wall."
   ],
-  "virtual": true,
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Passing the Torch, Expanding the Table",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-passing-the-torch-expanding-the-table",
+    "role": ""
+   }
+  ]
  }
 };
