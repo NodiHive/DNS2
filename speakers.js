@@ -58,6 +58,7 @@ window.DNS_SPEAKERS = {
   "name": "Sarah Noe-Danzl",
   "sort": "02",
   "title": "Chief Marketing Officer, Skillable",
+  "img": "spk-sarah-noe-danzl.jpg",
   "bio": [
    "Sarah Noe-Danzl is Chief Marketing Officer of Skillable, a global skills company, where she leads global marketing and go-to-market strategy and helps decide who gets the chance to lead. She previously served as Communications Officer and VP of Customer Marketing at Degreed, and has spent about 15 years in the learning space, mostly with high-growth SaaS companies."
   ],
