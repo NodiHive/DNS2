@@ -21,11 +21,53 @@ window.DNS_SPEAKERS = {
     "role": "Moderator"
    },
    {
+    "title": "Who Gets Seen as a Leader?",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-who-gets-seen-as-a-leader",
+    "role": "Moderator"
+   },
+   {
     "title": "Protecting Every Mind: The Next Frontier of Corporate Trust",
     "day": "Day 2",
     "when": "Tue · Jan 19",
     "id": "s-protecting-every-mind-the-next-frontier-of-corporate-trust",
     "role": "Moderator"
+   }
+  ]
+ },
+ "porres": {
+  "name": "Eric Porres",
+  "sort": "01",
+  "title": "Chief AI Officer, Logitech",
+  "img": "spk-eric-porres.jpg",
+  "bio": [
+   "Eric Porres is Chief AI Officer at Logitech, leading enterprise AI strategy across a global organization of approximately 7,000 employees in more than 40 countries. His work focuses on turning experimentation into practical business capability through workforce enablement, workflow redesign, measurement, and appropriate controls. Before his AI leadership roles, he spent two decades building and leading marketing technology companies."
+  ],
+  "sessions": [
+   {
+    "title": "Human Flourishing in the Age of AI",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-human-flourishing-in-the-age-of-ai",
+    "role": ""
+   }
+  ]
+ },
+ "danzl": {
+  "name": "Sarah Noe-Danzl",
+  "sort": "02",
+  "title": "Chief Marketing Officer, Skillable",
+  "bio": [
+   "Sarah Noe-Danzl is Chief Marketing Officer of Skillable, a global skills company, where she leads global marketing and go-to-market strategy and helps decide who gets the chance to lead. She previously served as Communications Officer and VP of Customer Marketing at Degreed, and has spent about 15 years in the learning space, mostly with high-growth SaaS companies."
+  ],
+  "sessions": [
+   {
+    "title": "Who Gets Seen as a Leader?",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-who-gets-seen-as-a-leader",
+    "role": ""
    }
   ]
  },
@@ -455,24 +497,6 @@ window.DNS_SPEAKERS = {
     "day": "Virtual program",
     "when": "Jan 20–22",
     "id": "s-neurodiversity-education-and-innovation",
-    "role": ""
-   }
-  ]
- },
- "porres": {
-  "name": "Eric Porres",
-  "sort": "Porres",
-  "title": "Chief AI Officer, Logitech",
-  "img": "spk-eric-porres.jpg",
-  "bio": [
-   "Eric Porres is Chief AI Officer at Logitech, leading enterprise AI strategy across a global organization of approximately 7,000 employees in more than 40 countries. His work focuses on turning experimentation into practical business capability through workforce enablement, workflow redesign, measurement, and appropriate controls. Before his AI leadership roles, he spent two decades building and leading marketing technology companies."
-  ],
-  "sessions": [
-   {
-    "title": "Human Flourishing in the Age of AI",
-    "day": "Day 2",
-    "when": "Tue · Jan 19",
-    "id": "s-human-flourishing-in-the-age-of-ai",
     "role": ""
    }
   ]
