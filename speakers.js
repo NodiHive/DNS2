@@ -459,6 +459,24 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "porres": {
+  "name": "Eric Porres",
+  "sort": "Porres",
+  "title": "Chief AI Officer, Logitech",
+  "img": "spk-eric-porres.jpg",
+  "bio": [
+   "Eric Porres is Chief AI Officer at Logitech, leading enterprise AI strategy across a global organization of approximately 7,000 employees in more than 40 countries. His work focuses on turning experimentation into practical business capability through workforce enablement, workflow redesign, measurement, and appropriate controls. Before his AI leadership roles, he spent two decades building and leading marketing technology companies."
+  ],
+  "sessions": [
+   {
+    "title": "Human Flourishing in the Age of AI",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-human-flourishing-in-the-age-of-ai",
+    "role": ""
+   }
+  ]
+ },
  "rakhiba": {
   "name": "Shabnam Rakhiba J.",
   "sort": "Rakhiba",
