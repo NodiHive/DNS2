@@ -628,7 +628,7 @@ window.DNS_SPEAKERS = {
  "snyder": {
   "name": "Dr. Sean E. Snyder",
   "sort": "Snyder",
-  "img": "spk-sean-snyder.jpg",
+  "img": "spk-sean-snyder-2026.jpg",
   "title": "Founder, Logira; Director of Implementation and Technical Assistance, The Baker Center for Children and Families",
   "bio": [
    "Sean E. Snyder, DPA, MSW, LCSW, is the founder of Logira, a nonprofit that gives psychological and behavioral science away to everyday people. Through Logira he is developing Therapeutic Intelligence, a practical approach to noticing when someone needs help, responding in a way that restores, and helping them get back to everyday life. He is Director of Implementation and Technical Assistance at the Baker Center for Children and Families, a Harvard Medical School affiliate. He is also AI Clinical Safety Lead at Flourish Science, where he works on AI wellness tools that send people back into their day instead of competing for their attention.",
