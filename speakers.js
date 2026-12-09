@@ -555,10 +555,10 @@ window.DNS_SPEAKERS = {
  "regan": {
   "name": "Hillary Regan",
   "sort": "Regan",
-  "title": "Global Neurodiversity Integration Lead; Director/Principal Scientist, Merck",
+  "title": "Global Neurodiversity Integration Lead; Director, MSD",
   "img": "spk-hillary-regan.jpg",
   "bio": [
-   "Hillary Regan combines a long scientific career at Merck with global leadership of its capABILITY Network. She is Director/Principal Scientist in preclinical development and nonclinical drug safety operations, and Merck’s Global Neurodiversity Integration Lead, having previously served as capABILITY Network Global Co-Lead. Her work spans training strategy, compliance, organizational readiness, operational effectiveness, and responsible AI adoption, connecting scientific operations with workplace learning and accessibility. Earlier scientific roles covered cardiovascular, renal, stroke, neurodegeneration, and safety pharmacology research."
+   "Hillary Regan combines a long scientific career at MSD with global leadership of its capABILITY Network. She is a Director in preclinical development and nonclinical drug safety operations, and MSD’s Global Neurodiversity Integration Lead, having previously served as capABILITY Network Global Co-Lead. Her work spans training strategy, compliance, organizational readiness, operational effectiveness, and responsible AI adoption, connecting scientific operations with workplace learning and accessibility. Earlier scientific roles covered cardiovascular, renal, stroke, neurodegeneration, and safety pharmacology research."
   ],
   "sessions": [
    {
@@ -629,10 +629,10 @@ window.DNS_SPEAKERS = {
   "name": "Dr. Sean E. Snyder",
   "sort": "Snyder",
   "img": "spk-sean-snyder.jpg",
-  "title": "Director of Implementation and Technical Assistance, The Baker Center for Children and Families",
+  "title": "Founder, Logira; Director of Implementation and Technical Assistance, The Baker Center for Children and Families",
   "bio": [
-   "Sean E. Snyder, DPA, MSW, LCSW, is Director of Implementation and Technical Assistance at The Baker Center for Children and Families, which works to improve mental health outcomes for children and families by integrating research, clinical care, training, and policy.",
-   "He joined the Baker Center from Penn Medicine, bringing nearly a decade of experience in clinical practice, supervision, and program leadership, including assessment, crisis intervention, and trauma-focused treatment for young people. He has also served as Co-Chair of the Justice Consortium of the National Child Traumatic Stress Network and as adjunct faculty in Temple University’s MSW program."
+   "Sean E. Snyder, DPA, MSW, LCSW, is the founder of Logira, a nonprofit that gives psychological and behavioral science away to everyday people. Through Logira he is developing Therapeutic Intelligence, a practical approach to noticing when someone needs help, responding in a way that restores, and helping them get back to everyday life. He is Director of Implementation and Technical Assistance at the Baker Center for Children and Families, a Harvard Medical School affiliate. He is also AI Clinical Safety Lead at Flourish Science, where he works on AI wellness tools that send people back into their day instead of competing for their attention.",
+   "His research looks at how evidence-based mental health care works in real-world settings, focusing on implementation, trauma treatment and suicide prevention. He is the author of A Developmental Systems Guide for Child and Adolescent Behavioral Health Practitioners, an open-access textbook available through Temple University. He is a long-time collaborator with the National Child Traumatic Stress Network. His training and technical assistance work reaches professionals across the country, including in tribal nations, and professionals affected by the war in Ukraine. He received his clinical training and began his clinical career at Penn Medicine, and he is adjunct faculty at Temple University School of Social Work."
   ],
   "sessions": [
    {
