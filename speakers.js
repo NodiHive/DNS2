@@ -33,6 +33,13 @@ window.DNS_SPEAKERS = {
     "when": "Tue · Jan 19",
     "id": "s-protecting-every-mind-the-next-frontier-of-corporate-trust",
     "role": "Moderator"
+   },
+   {
+    "title": "Leadership Retreat & Corporate Roundtable",
+    "day": "Day 3",
+    "when": "Wed · Jan 20",
+    "id": "s-leadership-retreat-and-corporate-roundtable",
+    "role": ""
    }
   ]
  },
@@ -189,6 +196,13 @@ window.DNS_SPEAKERS = {
    "Jean Co is Associate Director, Technical Capability Business Engagement at MSD Czech Republic and a Global Co-Lead of the company’s capABILITY Network. Her earlier MSD roles include diversity and inclusion leadership, project management, customer master data management, and leading the Czech capABILITY chapter. Before MSD, she worked at Novartis and SITA and founded Bright Stars Preschool in Indonesia. She describes herself as a changemaker and innovator, with a focus on capability building, business engagement, and change management."
   ],
   "sessions": [
+   {
+    "title": "B/ERG Workshop",
+    "day": "Day 3",
+    "when": "Wed · Jan 20",
+    "id": "s-berg-workshop",
+    "role": "Moderator"
+   },
    {
     "title": "B/ERGs and Their Role in Supporting the AI Impact on Staff",
     "day": "Virtual program",
@@ -547,6 +561,13 @@ window.DNS_SPEAKERS = {
    "Hillary Regan combines a long scientific career at Merck with global leadership of its capABILITY Network. She is Director/Principal Scientist in preclinical development and nonclinical drug safety operations, and Merck’s Global Neurodiversity Integration Lead, having previously served as capABILITY Network Global Co-Lead. Her work spans training strategy, compliance, organizational readiness, operational effectiveness, and responsible AI adoption, connecting scientific operations with workplace learning and accessibility. Earlier scientific roles covered cardiovascular, renal, stroke, neurodegeneration, and safety pharmacology research."
   ],
   "sessions": [
+   {
+    "title": "B/ERG Workshop",
+    "day": "Day 3",
+    "when": "Wed · Jan 20",
+    "id": "s-berg-workshop",
+    "role": "Moderator"
+   },
    {
     "title": "Holistic Wellbeing in the Intelligence Age",
     "day": "Virtual program",
