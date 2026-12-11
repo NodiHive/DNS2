@@ -301,6 +301,8 @@
 
   @media (min-width:761px) and (max-width:900px){ .nav-links{ gap:15px; } .nav-links a, .drop-toggle{ font-size:11px; } }
   @media (max-width:760px){ .nav-links{ align-items:stretch; } .nav-drop{ align-self:stretch; } .drop-panel a{ display:block; text-align:left; } }
+  .nom-alt{ margin:8px 0 0; font-size:13px; color:var(--ink-muted); }
+  .nom-alt a{ color:var(--gold-soft); }
 </style>
 
   <style>
@@ -743,6 +745,7 @@
       <div class="nom-head">
         <p class="nom-eyebrow">Nomination</p>
         <p class="nom-heading" id="nomHeading">Nominate</p>
+        <p class="nom-alt">Form not loading? <a id="nomAlt" href="nominations.html" target="_blank" rel="noopener">Open it in a new tab &rarr;</a></p>
       </div>
       <div class="nom-frame" id="nomFrame"></div>
     </div>
@@ -765,6 +768,7 @@
     function open(url, label, h, trigger){
       lastFocus = trigger || null;
       heading.textContent = 'Nominate for ' + label;
+      var alt = document.getElementById('nomAlt'); if(alt && trigger) alt.href = trigger.getAttribute('href');
       frame.style.setProperty('--nom-h', (h || 660) + 'px');
       frame.innerHTML = '';
       var f = document.createElement('iframe');
