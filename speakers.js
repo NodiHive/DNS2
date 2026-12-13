@@ -416,6 +416,16 @@ window.DNS_SPEAKERS = {
   ],
   "sessions": []
  },
+ "moon": {
+  "name": "Dr. Michael M. Moon",
+  "sort": "Moon",
+  "title": "Director, People Intelligence, AbbVie",
+  "img": "spk-michael-moon.jpg",
+  "bio": [
+   "Dr. Michael Moon leads People Intelligence at AbbVie, bringing together employee feedback, advanced analytics, and workforce research to inform organizational decisions. Her work includes the responsible use of AI and machine learning with people data, continuous employee listening, and turning research into practical guidance for leaders. She previously led AbbVie’s Organizational Research and Insights team and built global people analytics functions at Viasat and Align Technology. A co-chair of People Analytics World since 2022, she has also been a research leader at Aberdeen Group and i4cp and a lecturer in people analytics at Columbia University. She is a speaker and advocate for neuroinclusion at work and serves on the board of Disability:IN Chicagoland."
+  ],
+  "sessions": []
+ },
  "oladimeji": {
   "name": "Layla Oladimeji",
   "sort": "Oladimeji",
