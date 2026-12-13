@@ -79,24 +79,6 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
- "allen": {
-  "name": "Laura Allen",
-  "sort": "Allen",
-  "title": "Director, Products for All, Google",
-  "img": "spk-laura-allen.jpg",
-  "bio": [
-   "Laura Allen is Director of Products for All at Google. Her previous Google roles include Director of Accessibility and Disability Innovation, Head of Strategy and Programs for Accessibility and Disability Inclusion, and senior program management for Chrome and Chrome OS accessibility, alongside global employee resource group leadership. She chairs the board of Teach Access, which connects education, industry, and disability organizations around digital accessibility skills, and previously served on the board of LightHouse for the Blind and Visually Impaired."
-  ],
-  "sessions": [
-   {
-    "title": "Using AI to Build Neurodivergent-Friendly Products",
-    "day": "Virtual program",
-    "when": "Jan 20–22",
-    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
-    "role": ""
-   }
-  ]
- },
  "barnett": {
   "name": "Neil Barnett",
   "sort": "Barnett",
@@ -478,7 +460,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Christopher Patnoe leads accessibility and disability innovation across EMEA at Google, working with product, engineering, design, and partnership teams to make technology usable in everyday life. His work includes building Google’s Accessibility Discovery Centres, where visitors experience assistive technologies and accessible design first-hand. He advises ATscale and Open Inclusion and has worked on immersive captions with the World Wide Web Consortium. Before Google, he developed and shipped products at Apple, Sony Ericsson, and Disney across video, mobile, gaming, and augmented reality."
   ],
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Using AI to Build Neurodivergent-Friendly Products",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
+    "role": ""
+   }
+  ]
  },
  "pilotto": {
   "name": "Rudy Pilotto",
