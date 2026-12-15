@@ -257,6 +257,24 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "garrelts": {
+  "name": "Lisa Garrelts",
+  "sort": "Garrelts",
+  "title": "Founder & CEO, NeuroMynds and NeurOs",
+  "img": "spk-lisa-garrelts.jpg",
+  "bio": [
+   "Lisa Garrelts is an entrepreneur, keynote speaker, and people and culture leader whose work connects neuroscience, organizational design, and AI strategy. She founded NeuroMynds, a platform and community for non-linear thinkers that combines self-reflection tools, education, and mentoring, and created NeurOs, an enterprise diagnostic that identifies workplace friction and links organizational design to the practical challenges of AI adoption. She advocates universal workplace design: workflows, communication, and working conditions built around different ways of thinking. Previously she was Senior Vice President of Talent & Innovation and of People & Talent at Sygnum Bank and Head of Human Resources at the Cardano Foundation, with about two decades in people and organizational development across life sciences, banking, and technology. She also advises Pleinert & Partner on AI, scaling, and transformation."
+  ],
+  "sessions": [
+   {
+    "title": "The Universal Workplace",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-the-universal-workplace",
+    "role": ""
+   }
+  ]
+ },
  "higgs": {
   "name": "Matthew Higgs",
   "sort": "Higgs",
