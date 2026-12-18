@@ -662,6 +662,16 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "tanase": {
+  "name": "Ioana Tanase",
+  "sort": "Tanase",
+  "title": "AI and Accessibility Program Manager, Microsoft",
+  "img": "spk-ioana-tanase.jpg",
+  "bio": [
+   "Ioana Tanase works where AI meets accessibility at Microsoft, leading work on how people with disabilities are represented in AI systems. She partners with engineering teams to identify risks, evaluate systems and build safeguards in line with Microsoft’s Responsible AI principles, with work spanning AI safety testing, policy implementation and safety system messages. Her recent work includes an open-source dataset for evaluating disability representation in large language models, shaped with input from the disability community, and an AI accessibility course co-developed with Kartik Sawhney. She joined Microsoft in 2010, moving into AI and accessibility in 2021 after roles in university engineering, Microsoft Research PhD and global MBA recruitment, and in 2024 took part in OpenAI’s Red Teaming Network assessing GPT-4o. She advises startups and nonprofits, coaches professionals on practical AI use, and speaks openly about her own dyslexia, including at AbilityNet TechShare Pro."
+  ],
+  "sessions": []
+ },
  "tsoupikova": {
   "name": "Daria Tsoupikova",
   "sort": "Tsoupikova",
