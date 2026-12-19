@@ -275,16 +275,6 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
- "higgs": {
-  "name": "Matthew Higgs",
-  "sort": "Higgs",
-  "title": "Global Vice President, Service Design, Randstad Enterprise",
-  "img": "spk-matthew-higgs.jpg",
-  "bio": [
-   "Matthew Higgs designs global permanent workforce solutions at Randstad Enterprise, connecting client needs with operational delivery through scalable recruitment process outsourcing models. He leads Randstad’s partnership with Made By Dyslexia, working to integrate neurodiverse talent strategies into executive hiring and succession planning, with initiatives including the Dyslexic Thinking Workplace Navigator and Playbook. Drawing on product management, product marketing, and talent acquisition, he advises executive teams on recruitment models, early careers, technology, and talent as a competitive advantage."
-  ],
-  "sessions": []
- },
  "idle": {
   "name": "Ben Idle",
   "sort": "Idle",
