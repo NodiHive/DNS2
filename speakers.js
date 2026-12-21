@@ -179,7 +179,7 @@ window.DNS_SPEAKERS = {
   ],
   "sessions": [
    {
-    "title": "B/ERG Workshop",
+    "title": "From the Ground Up: How Employees Are Driving AI Transformation",
     "day": "Day 3",
     "when": "Wed · Jan 20",
     "id": "s-berg-workshop",
@@ -570,7 +570,7 @@ window.DNS_SPEAKERS = {
   ],
   "sessions": [
    {
-    "title": "B/ERG Workshop",
+    "title": "From the Ground Up: How Employees Are Driving AI Transformation",
     "day": "Day 3",
     "when": "Wed · Jan 20",
     "id": "s-berg-workshop",
