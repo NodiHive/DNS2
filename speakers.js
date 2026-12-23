@@ -275,6 +275,18 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "hammond": {
+  "name": "Ryan Hammond",
+  "sort": "Hammond",
+  "title": "Founding Executive Director, Eagles Autism Foundation",
+  "img": "spk-ryan-hammond.jpg",
+  "bio": [
+   "Ryan Hammond is the founding Executive Director of the Eagles Autism Foundation, transforming a signature fundraising event into a year-round movement advancing autism research, care, and inclusion. Under her leadership, the foundation has raised more than $60 million since 2018, with 100% supporting autism research and care. She has advanced sensory accessibility, inclusive employment, and fan engagement within the Philadelphia Eagles organization. An international speaker, Hammond shares her expertise through keynote addresses, panel discussions, and fireside chats. Her global engagement includes scientific gatherings in Brazil and London and an All Abilities clinic serving the United Kingdom community.",
+   "With more than 15 years dedicated to the autism community, Hammond previously served as Executive Director of Saint Joseph’s University’s Kinney Center for Autism Education and Support. She serves on the Kinney Center Advisory Board, the Executive Committee for Cities of Inclusion, and the Executive Board of the Neurodiversity Employment Network.",
+   "A Delaware County native, Hammond holds degrees from Neumann University and Saint Joseph’s University. She champions a clear mission: turning autism awareness into action and lasting inclusion."
+  ],
+  "sessions": []
+ },
  "idle": {
   "name": "Ben Idle",
   "sort": "Idle",
@@ -584,6 +596,18 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "sakharuk": {
+  "name": "Tetiana Sakharuk",
+  "sort": "Sakharuk",
+  "title": "Executive Director, UN Global Compact Ukraine; Chair, Regional Network Council for Eastern Europe and Central Asia",
+  "img": "spk-tetiana-sakharuk.jpg",
+  "bio": [
+   "Tetiana Sakharuk leads UN Global Compact Ukraine and, since 2024, has chaired the UN Global Compact Regional Network Council for Eastern Europe and Central Asia. Her work brings businesses, international partners, and public institutions together around responsible business practices and Ukraine’s recovery, including advancing anti-corruption priorities in Ukraine’s EU accession process.",
+   "She advocates integrating mental health and wellbeing into business as part of human rights and responsible leadership. Under her leadership, UN Global Compact Ukraine launched Mental Help, which offers free psychological assistance to people affected by the war.",
+   "A lawyer by background, she holds an LL.M. from Chicago-Kent College of Law and a Ph.D. from Taras Shevchenko National University of Kyiv. She speaks and moderates on business integrity, sustainable reconstruction, responsible AI, and the role of business in strengthening communities."
+  ],
+  "sessions": []
  },
  "sargent": {
   "name": "Kay Sargent",
