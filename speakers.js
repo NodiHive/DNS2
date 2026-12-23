@@ -61,9 +61,29 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "hammond": {
+  "name": "Ryan Hammond",
+  "sort": "02",
+  "title": "Founding Executive Director, Eagles Autism Foundation",
+  "img": "spk-ryan-hammond.jpg",
+  "bio": [
+   "Ryan Hammond is the founding Executive Director of the Eagles Autism Foundation, transforming a signature fundraising event into a year-round movement advancing autism research, care, and inclusion. Under her leadership, the foundation has raised more than $60 million since 2018, with 100% supporting autism research and care. She has advanced sensory accessibility, inclusive employment, and fan engagement within the Philadelphia Eagles organization. An international speaker, Hammond shares her expertise through keynote addresses, panel discussions, and fireside chats. Her global engagement includes scientific gatherings in Brazil and London and an All Abilities clinic serving the United Kingdom community.",
+   "With more than 15 years dedicated to the autism community, Hammond previously served as Executive Director of Saint Joseph’s University’s Kinney Center for Autism Education and Support. She serves on the Kinney Center Advisory Board, the Executive Committee for Cities of Inclusion, and the Executive Board of the Neurodiversity Employment Network.",
+   "A Delaware County native, Hammond holds degrees from Neumann University and Saint Joseph’s University. She champions a clear mission: turning autism awareness into action and lasting inclusion."
+  ],
+  "sessions": [
+   {
+    "title": "A Life of Possibility",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-a-life-of-possibility",
+    "role": ""
+   }
+  ]
+ },
  "danzl": {
   "name": "Sarah Noe-Danzl",
-  "sort": "02",
+  "sort": "03",
   "title": "Chief Marketing Officer, Skillable",
   "img": "spk-sarah-noe-danzl.jpg",
   "bio": [
@@ -75,6 +95,25 @@ window.DNS_SPEAKERS = {
     "day": "Day 2",
     "when": "Tue · Jan 19",
     "id": "s-who-gets-seen-as-a-leader",
+    "role": ""
+   }
+  ]
+ },
+ "damianos": {
+  "name": "Stephen Damianos",
+  "sort": "04",
+  "title": "Executive Director, Neurorights Foundation, and Fellow, Harvard Kennedy School of Public Policy",
+  "img": "spk-stephen-damianos.jpg",
+  "bio": [
+   "Stephen Damianos is a scholar and practitioner working at the intersection of public policy, ethics, and technology governance. He is Executive Director of the Neurorights Foundation, where he leads global efforts to harness neurotechnologies for social good and protect against their misuse. His work spans research, policy development, and advocacy, in close collaboration with governments, multilateral institutions, industry leaders, and policymakers around the world. His research has been featured on the front page of the New York Times, and led to briefings at the White House, the National Security Council, the U.S. State Department, and the United Nations.",
+   "He is also a Lecturer in Ethics and Public Policy at Cornell University and a Fellow in Technology and Human Rights at Harvard University’s Carr-Ryan Center. In addition to his work in the emerging technology space, Damianos conducts research on borders, migration, and digitalization. He is the author of “Asylum Is Unavailable: Absence and Absurdity at the Digital Border,” published by University of California Press in 2026. Damianos holds a PhD (DPhil) in International Development from the University of Oxford, an MPhil in Development Studies from the University of Cambridge, and a B.A. in Political Science from the University of Pennsylvania. He is a Truman Scholar and a Rhodes Scholar."
+  ],
+  "sessions": [
+   {
+    "title": "Protecting Every Mind: The Next Frontier of Corporate Trust",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-protecting-every-mind-the-next-frontier-of-corporate-trust",
     "role": ""
    }
   ]
@@ -194,25 +233,6 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
- "damianos": {
-  "name": "Stephen Damianos",
-  "sort": "Damianos",
-  "title": "Executive Director, Neurorights Foundation, and Fellow, Harvard Kennedy School of Public Policy",
-  "img": "spk-stephen-damianos.jpg",
-  "bio": [
-   "Stephen Damianos is a scholar and practitioner working at the intersection of public policy, ethics, and technology governance. He is Executive Director of the Neurorights Foundation, where he leads global efforts to harness neurotechnologies for social good and protect against their misuse. His work spans research, policy development, and advocacy, in close collaboration with governments, multilateral institutions, industry leaders, and policymakers around the world. His research has been featured on the front page of the New York Times, and led to briefings at the White House, the National Security Council, the U.S. State Department, and the United Nations.",
-   "He is also a Lecturer in Ethics and Public Policy at Cornell University and a Fellow in Technology and Human Rights at Harvard University’s Carr-Ryan Center. In addition to his work in the emerging technology space, Damianos conducts research on borders, migration, and digitalization. He is the author of “Asylum Is Unavailable: Absence and Absurdity at the Digital Border,” published by University of California Press in 2026. Damianos holds a PhD (DPhil) in International Development from the University of Oxford, an MPhil in Development Studies from the University of Cambridge, and a B.A. in Political Science from the University of Pennsylvania. He is a Truman Scholar and a Rhodes Scholar."
-  ],
-  "sessions": [
-   {
-    "title": "Protecting Every Mind: The Next Frontier of Corporate Trust",
-    "day": "Day 2",
-    "when": "Tue · Jan 19",
-    "id": "s-protecting-every-mind-the-next-frontier-of-corporate-trust",
-    "role": ""
-   }
-  ]
- },
  "cschwallie": {
   "name": "Cathy Schwallie Farmer",
   "sort": "Farmer",
@@ -274,18 +294,6 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
- },
- "hammond": {
-  "name": "Ryan Hammond",
-  "sort": "Hammond",
-  "title": "Founding Executive Director, Eagles Autism Foundation",
-  "img": "spk-ryan-hammond.jpg",
-  "bio": [
-   "Ryan Hammond is the founding Executive Director of the Eagles Autism Foundation, transforming a signature fundraising event into a year-round movement advancing autism research, care, and inclusion. Under her leadership, the foundation has raised more than $60 million since 2018, with 100% supporting autism research and care. She has advanced sensory accessibility, inclusive employment, and fan engagement within the Philadelphia Eagles organization. An international speaker, Hammond shares her expertise through keynote addresses, panel discussions, and fireside chats. Her global engagement includes scientific gatherings in Brazil and London and an All Abilities clinic serving the United Kingdom community.",
-   "With more than 15 years dedicated to the autism community, Hammond previously served as Executive Director of Saint Joseph’s University’s Kinney Center for Autism Education and Support. She serves on the Kinney Center Advisory Board, the Executive Committee for Cities of Inclusion, and the Executive Board of the Neurodiversity Employment Network.",
-   "A Delaware County native, Hammond holds degrees from Neumann University and Saint Joseph’s University. She champions a clear mission: turning autism awareness into action and lasting inclusion."
-  ],
-  "sessions": []
  },
  "idle": {
   "name": "Ben Idle",
