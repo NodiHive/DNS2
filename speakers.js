@@ -118,24 +118,6 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
- "barnett": {
-  "name": "Neil Barnett",
-  "sort": "Barnett",
-  "title": "Chief Accessibility Officer, Microsoft",
-  "img": "spk-neil-barnett.jpg",
-  "bio": [
-   "Neil Barnett is Microsoft’s Chief Accessibility Officer, working at the intersection of technology, business, and society, where relationships and clear strategy are key to solving complex accessibility challenges. He is a co-founder of the Neurodiversity @ Work Employer Roundtable and a board member of Lime Connect. His work includes Microsoft’s neurodiversity hiring program and practical resources for jobseekers with disabilities."
-  ],
-  "sessions": [
-   {
-    "title": "Using AI to Build Neurodivergent-Friendly Products",
-    "day": "Virtual program",
-    "when": "Jan 20–22",
-    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
-    "role": ""
-   }
-  ]
- },
  "bhaijee": {
   "name": "Rukasana Bhaijee",
   "sort": "Bhaijee",
@@ -692,7 +674,15 @@ window.DNS_SPEAKERS = {
   "bio": [
    "Ioana Tanase works where AI meets accessibility at Microsoft, leading work on how people with disabilities are represented in AI systems. She partners with engineering teams to identify risks, evaluate systems and build safeguards in line with Microsoft’s Responsible AI principles, with work spanning AI safety testing, policy implementation and safety system messages. Her recent work includes an open-source dataset for evaluating disability representation in large language models, shaped with input from the disability community, and an AI accessibility course co-developed with Kartik Sawhney. She joined Microsoft in 2010, moving into AI and accessibility in 2021 after roles in university engineering, Microsoft Research PhD and global MBA recruitment, and in 2024 took part in OpenAI’s Red Teaming Network assessing GPT-4o. She advises startups and nonprofits, coaches professionals on practical AI use, and speaks openly about her own dyslexia, including at AbilityNet TechShare Pro."
   ],
-  "sessions": []
+  "sessions": [
+   {
+    "title": "Using AI to Build Neurodivergent-Friendly Products",
+    "day": "Virtual program",
+    "when": "Jan 20–22",
+    "id": "s-using-ai-to-build-neurodivergent-friendly-products",
+    "role": ""
+   }
+  ]
  },
  "tsoupikova": {
   "name": "Daria Tsoupikova",
