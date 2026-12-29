@@ -339,9 +339,9 @@ window.DNS_SPEAKERS = {
   "name": "Serena Lee",
   "sort": "Lee",
   "img": "spk-serena-lee.jpg",
-  "title": "Global Shaper, World Economic Forum; Head, Global Shapers Hong Kong Hub",
+  "title": "Head, WEF Global Shapers Hong Kong Hub",
   "bio": [
-   "Serena Lee has been selected as one of 50 Global Shapers to represent the World Economic Forum’s Global Shapers Community in Davos in 2027. She heads the Global Shapers Hong Kong hub and brings a background in neuropsychology and social innovation to her work."
+   "Serena Lee has been selected as one of 50 Global Shapers to represent the World Economic Forum’s Global Shapers Community in Davos in 2027. She heads the WEF Global Shapers Hong Kong hub and brings a background in neuropsychology and social innovation to her work."
   ],
   "sessions": [
    {
@@ -429,7 +429,7 @@ window.DNS_SPEAKERS = {
  "montecino": {
   "name": "Natalie Montecino",
   "sort": "Montecino",
-  "title": "Executive Director, Climate Democracy Initiative; World Economic Forum Global Shaper",
+  "title": "Executive Director, Climate Democracy Initiative; WEF Global Shaper",
   "img": "spk-natalie-montecino.jpg",
   "bio": [
    "Natalie Montecino leads the Climate Democracy Initiative, overseeing strategy, fundraising, partnerships, and programs that connect climate governance with civic participation. She is an instructor with Stanford’s Program on International and Cross-Cultural Education, including its e-Minamata and e-Entrepreneurship Japan programs, and a non-resident fellow at the Cornell Center on Democracy. A World Economic Forum Global Shaper and 2026 Colorado Governor’s Fellow, her work brings together policy, education, technology, entrepreneurship, and international collaboration."
