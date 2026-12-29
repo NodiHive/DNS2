@@ -277,6 +277,16 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "harari": {
+  "name": "Laurence Harari Lehmann",
+  "sort": "Harari Lehmann",
+  "title": "Attorney and Co-founder, NeuroFab",
+  "img": "spk-laurence-harari-lehmann.jpg",
+  "bio": [
+   "Laurence Harari Lehmann is an attorney and co-founder of NeuroFab, a non-profit association dedicated to neuroinclusion. NeuroFab hosts the online Thoughts of Inclusion Series, where interdisciplinary experts challenge perceptions and inspire change. A passionate neurodiversity advocate, Laurence draws on more than 25 years of experience, from top international law firms to senior leadership roles at global financial institutions, to bring a unique perspective to inclusion in education, the workplace and public policy."
+  ],
+  "sessions": []
+ },
  "idle": {
   "name": "Ben Idle",
   "sort": "Idle",
@@ -526,6 +536,14 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "posta": {
+  "name": "Donat Posta",
+  "sort": "Posta",
+  "title": "Founder, Scoutlabs; Impact Officer, Global Shapers Budapest Hub",
+  "img": "spk-donat-posta.jpg",
+  "bio": [],
+  "sessions": []
+ },
  "rakhiba": {
   "name": "Shabnam Rakhiba J.",
   "sort": "Rakhiba",
@@ -720,6 +738,14 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "yeow": {
+  "name": "Justin Yeow",
+  "sort": "Yeow",
+  "title": "Global Shaper, World Economic Forum; Curator, Global Shapers Kuala Lumpur Hub",
+  "img": "spk-justin-yeow.jpg",
+  "bio": [],
+  "sessions": []
  },
  "zhumabayeva": {
   "name": "Dayana Zhumabayeva",
