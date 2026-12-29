@@ -529,7 +529,7 @@ window.DNS_SPEAKERS = {
  "posta": {
   "name": "Donat Posta",
   "sort": "Posta",
-  "title": "Founder, Scoutlabs",
+  "title": "Founder, Scoutlabs; Impact Officer, Global Shapers Budapest Hub",
   "img": "spk-donat-posta.jpg",
   "bio": [],
   "sessions": []
