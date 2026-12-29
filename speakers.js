@@ -539,7 +539,7 @@ window.DNS_SPEAKERS = {
  "posta": {
   "name": "Donat Posta",
   "sort": "Posta",
-  "title": "Founder, Scoutlabs; Impact Officer, Global Shapers Budapest Hub",
+  "title": "Founder, Scoutlabs; Impact Officer, WEF Global Shapers Budapest Hub",
   "img": "spk-donat-posta.jpg",
   "bio": [],
   "sessions": []
@@ -742,7 +742,7 @@ window.DNS_SPEAKERS = {
  "yeow": {
   "name": "Justin Yeow",
   "sort": "Yeow",
-  "title": "Global Shaper, World Economic Forum; Curator, Global Shapers Kuala Lumpur Hub",
+  "title": "Curator, WEF Global Shapers Kuala Lumpur Hub",
   "img": "spk-justin-yeow.jpg",
   "bio": [],
   "sessions": []
