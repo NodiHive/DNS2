@@ -526,6 +526,14 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "posta": {
+  "name": "Donat Posta",
+  "sort": "Posta",
+  "title": "Founder, Scoutlabs",
+  "img": "spk-donat-posta.jpg",
+  "bio": [],
+  "sessions": []
+ },
  "rakhiba": {
   "name": "Shabnam Rakhiba J.",
   "sort": "Rakhiba",
@@ -720,6 +728,14 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "yeow": {
+  "name": "Justin Yeow",
+  "sort": "Yeow",
+  "title": "Global Shaper, World Economic Forum; Curator, Global Shapers Kuala Lumpur Hub",
+  "img": "spk-justin-yeow.jpg",
+  "bio": [],
+  "sessions": []
  },
  "zhumabayeva": {
   "name": "Dayana Zhumabayeva",
