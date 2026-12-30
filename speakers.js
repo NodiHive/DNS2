@@ -375,6 +375,16 @@ window.DNS_SPEAKERS = {
   "img": "wall-photos/Nat%20Lyckowski.png",
   "sessions": []
  },
+ "maunoir": {
+  "name": "Louise Maunoir",
+  "sort": "Maunoir",
+  "title": "Co-Founder, Giff",
+  "img": "spk-louise-maunoir.jpg",
+  "bio": [
+   "Louise Maunoir is Co-Founder of Giff, an early-stage investment initiative dedicated to backing neurodivergent founders globally. Giff is building a new ecosystem for neurodivergent entrepreneurship, combining early-stage capital with a dedicated support programme designed around the strengths and needs of different founders."
+  ],
+  "sessions": []
+ },
  "mckinney": {
   "name": "Kenneth McKinney",
   "sort": "McKinney",
@@ -499,6 +509,16 @@ window.DNS_SPEAKERS = {
     "role": ""
    }
   ]
+ },
+ "pikul": {
+  "name": "Dominika Pikul",
+  "sort": "Pikul",
+  "title": "Neuroscience Researcher; Founder, NeuroEdge Labs",
+  "img": "",
+  "bio": [
+   "Dominika Pikul is a neuroscience researcher, speaker and entrepreneur. She founded NeuroEdge Labs, which develops scalable tools that help organisations build neuroinclusion into everyday processes as AI reshapes the workplace. In her consulting practice, she advises HR, L&D and executive teams on neurodiversity strategy, neuroinclusive leadership and cognitive performance. To date, she has worked with more than 50 global organisations. She holds an MSc in Neuroscience and Psychology of Mental Health from King's College London and is a PhD candidate in Cognitive Neuroscience at Jagiellonian University, where she studies brain connectivity in ADHD. She is a postgraduate lecturer in Neurodiversity in Business at SWPS University in Warsaw and co-authored a national report on the barriers neurodivergent people face in the Polish labour market, with system-level recommendations. Before founding NeuroEdge, she spent ten years in financial services in the UK and Poland, which shapes her practical approach to applying research in organisations."
+  ],
+  "sessions": []
  },
  "pilotto": {
   "name": "Rudy Pilotto",
@@ -745,6 +765,16 @@ window.DNS_SPEAKERS = {
   "title": "Curator, WEF Global Shapers Kuala Lumpur Hub",
   "img": "spk-justin-yeow.jpg",
   "bio": [],
+  "sessions": []
+ },
+ "wang": {
+  "name": "Christal Wang",
+  "sort": "Wang",
+  "title": "Co-Founder & CEO, Shimmer; ADHD Advocate",
+  "img": "spk-christal-wang.jpg",
+  "bio": [
+   "Christal Wang is the Co-Founder and CEO of Shimmer, a behavioral support and ADHD coaching platform, and the creator of Indy, its free AI support tool. A Forbes 30 Under 30 honoree, Y Combinator alumna, and ICF-credentialed coach, she is also an ADHD advocate and creator who reaches more than 250,000 people as @adhd.christal."
+  ],
   "sessions": []
  },
  "zhumabayeva": {
