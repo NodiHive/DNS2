@@ -1,5 +1,13 @@
 /* Confirmed speakers, shared by the agenda and the Confirmed Speakers page. */
 window.DNS_SPEAKERS = {
+ "daye": {
+  "name": "Baria Daye",
+  "sort": "Daye",
+  "title": "Alumna, WEF Global Shapers Washington, DC Hub",
+  "img": "",
+  "bio": [],
+  "sessions": []
+ },
  "dunne": {
   "name": "Dr. Maureen Dunne",
   "sort": "0",
