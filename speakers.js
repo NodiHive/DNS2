@@ -516,7 +516,7 @@ window.DNS_SPEAKERS = {
   "title": "Neuroscience Researcher; Founder, NeuroEdge Labs",
   "img": "",
   "bio": [
-   "Dominika Pikul is a neuroscience researcher, speaker and entrepreneur. She founded NeuroEdge Labs, which develops scalable tools that help organisations build neuroinclusion into everyday processes as AI reshapes the workplace. In her consulting practice, she advises HR, L&D and executive teams on neurodiversity strategy, neuroinclusive leadership and cognitive performance. To date, she has worked with more than 50 global organisations. She holds an MSc in Neuroscience and Psychology of Mental Health from King's College London and is a PhD candidate in Cognitive Neuroscience at Jagiellonian University, where she studies brain connectivity in ADHD. She is a postgraduate lecturer in Neurodiversity in Business at SWPS University in Warsaw and co-authored a national report on the barriers neurodivergent people face in the Polish labour market, with system-level recommendations. Before founding NeuroEdge, she spent ten years in financial services in the UK and Poland, which shapes her practical approach to applying research in organisations."
+   "Dominika Pikul is a neuroscience researcher, speaker and entrepreneur. She founded NeuroEdge Labs, which develops scalable tools that help organisations build neuroinclusion into everyday processes as AI reshapes the workplace. She holds an MSc in Neuroscience and Psychology of Mental Health from King's College London and is a PhD candidate in Cognitive Neuroscience at Jagiellonian University, where she studies brain connectivity in ADHD. She is a postgraduate lecturer in Neurodiversity in Business at SWPS University in Warsaw and co-authored a national report on the barriers neurodivergent people face in the Polish labour market, with system-level recommendations. Before founding NeuroEdge, she spent ten years in financial services in the UK and Poland, which shapes her practical approach to applying research in organisations."
   ],
   "sessions": []
  },
@@ -764,7 +764,9 @@ window.DNS_SPEAKERS = {
   "sort": "Yeow",
   "title": "Curator, WEF Global Shapers Kuala Lumpur Hub",
   "img": "spk-justin-yeow.jpg",
-  "bio": [],
+  "bio": [
+   "Justin Yeow is a Davos40 delegate, World Economic Forum Future26 Fellow, Curator of the WEF Global Shapers Kuala Lumpur Hub, and Growth Lead at Teleport (AirAsia), where he builds cross-border logistics solutions across Southeast Asia and China. As Co-founder of Forward Bridge, he champions AI literacy, personalised learning and future-of-work opportunities for underserved students, collaborating with organisations including OpenAI, WaveSparks and Creador Foundation. Drawing on his experience across entrepreneurship, technology and trade policy, Justin is passionate about creating inclusive opportunities for young people and strengthening Southeast Asia’s voice on the global stage."
+  ],
   "sessions": []
  },
  "wang": {
