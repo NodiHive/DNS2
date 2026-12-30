@@ -514,7 +514,7 @@ window.DNS_SPEAKERS = {
   "name": "Dominika Pikul",
   "sort": "Pikul",
   "title": "Neuroscience Researcher; Founder, NeuroEdge Labs",
-  "img": "",
+  "img": "spk-dominika-pikul.jpg",
   "bio": [
    "Dominika Pikul is a neuroscience researcher, speaker and entrepreneur. She founded NeuroEdge Labs, which develops scalable tools that help organisations build neuroinclusion into everyday processes as AI reshapes the workplace. She holds an MSc in Neuroscience and Psychology of Mental Health from King's College London and is a PhD candidate in Cognitive Neuroscience at Jagiellonian University, where she studies brain connectivity in ADHD. She is a postgraduate lecturer in Neurodiversity in Business at SWPS University in Warsaw and co-authored a national report on the barriers neurodivergent people face in the Polish labour market, with system-level recommendations. Before founding NeuroEdge, she spent ten years in financial services in the UK and Poland, which shapes her practical approach to applying research in organisations."
   ],
