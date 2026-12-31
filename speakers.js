@@ -144,6 +144,16 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "bolusani": {
+  "name": "Uday Kiran Bolusani",
+  "sort": "Bolusani",
+  "title": "Founder, The Autistic Leader; Cognitive Systems Architect",
+  "img": "spk-uday-kiran-bolusani.jpg",
+  "bio": [
+   "Uday Kiran Bolusani is an openly autistic leader focused on improving leadership effectiveness by designing systems that align with how brains actually work. Drawing on senior leadership experience and a background in organizational psychology and transformational leadership, he examines how many so-called “leadership competencies” are actually neuro-majority behavioral preferences rather than true drivers of performance. By distinguishing universal capabilities from culturally reinforced behaviors, he reframes leadership around clarity, judgment, accountability, and cognitive performance. His work aims to unlock underutilized brain capital, expand access to senior leadership and board roles, and advance leadership systems suited to the emerging brain economy—where cognitive capacity, clarity, and execution are core assets."
+  ],
+  "sessions": []
+ },
  "carroll": {
   "name": "Elaine Carroll",
   "sort": "Carroll",
