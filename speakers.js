@@ -155,10 +155,12 @@ window.DNS_SPEAKERS = {
  "bolusani": {
   "name": "Uday Kiran Bolusani",
   "sort": "Bolusani",
-  "title": "Founder, The Autistic Leader; Cognitive Systems Architect",
+  "title": "Enterprise Architect, SimCorp, former VP Fidelity Investments",
   "img": "spk-uday-kiran-bolusani.jpg",
   "bio": [
-   "Uday Kiran Bolusani is an openly autistic leader focused on improving leadership effectiveness by designing systems that align with how brains actually work. Drawing on senior leadership experience and a background in organizational psychology and transformational leadership, he examines how many so-called “leadership competencies” are actually neuro-majority behavioral preferences rather than true drivers of performance. By distinguishing universal capabilities from culturally reinforced behaviors, he reframes leadership around clarity, judgment, accountability, and cognitive performance. His work aims to unlock underutilized brain capital, expand access to senior leadership and board roles, and advance leadership systems suited to the emerging brain economy—where cognitive capacity, clarity, and execution are core assets."
+   "Uday Kiran Bolusani works with institutional investment clients on operating-model transformation at SimCorp. In Strategic Product Solutions, he engages senior executives on how front, middle, and back office workflows connect through SimCorp One. He brings 15 years of experience across asset management, insurance, and capital markets, with earlier roles at MassMutual, Fidelity, Aegon, and Morgan Stanley.",
+   "As founder of The Autistic Leader, he draws on his lived experience as an autistic senior leader to examine how organizations communicate, allocate thinking, and make decisions. His work focuses on designing leadership systems for different cognitive styles and on the relationship between human judgment and AI. He shares practical leadership approaches through essays, frameworks, speaking, and a podcast. The Autistic Leader is independent of his SimCorp role.",
+   "He is a former member of the SIFMA Asset Management Group Operations Executive Committee and the InvestOps USA advisory board. He is Dare to Lead trained, a Maxwell Leadership Certified Team Member, and a longtime financial-literacy volunteer through the SIFMA Foundation."
   ],
   "sessions": []
  },
