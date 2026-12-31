@@ -126,6 +126,14 @@ window.DNS_SPEAKERS = {
    }
   ]
  },
+ "alawlaqi": {
+  "name": "Ahmed Waqqas Alawlaqi",
+  "sort": "Alawlaqi",
+  "title": "Founder & CEO, NARVO; Initiative Lead, WEF Global Shapers Abu Dhabi Hub",
+  "img": "spk-ahmed-alawlaqi.jpg",
+  "bio": [],
+  "sessions": []
+ },
  "bhaijee": {
   "name": "Rukasana Bhaijee",
   "sort": "Bhaijee",
