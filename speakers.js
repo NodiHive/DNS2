@@ -168,7 +168,7 @@ window.DNS_SPEAKERS = {
   "name": "Patrice Bonfiglio",
   "sort": "Bonfiglio",
   "title": "Co-Founder and Chief Executive Officer, 156 Venture Capital",
-  "img": "",
+  "img": "spk-patrice-bonfiglio.jpg",
   "bio": [
    "Patrice Bonfiglio is Co-Founder and Chief Executive Officer of 156 Venture Capital, a former hedge fund executive, and podcast host who brings a rare combination of Wall Street expertise and personal insight to organizational strategy—particularly burnout.",
    "With nearly two decades of leadership in the institutional investment space, she most notably served as President of Sarissa Capital Management LP, where she also held roles as CFO, CCO, and COO. She operates at the highest levels of one of the world’s most demanding industries—where burnout often remains invisible until it becomes catastrophic.",
