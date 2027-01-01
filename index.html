@@ -464,6 +464,16 @@
   .speak-note .sn-link:hover, .speak-note .sn-link:focus-visible{ border-color:var(--gold-soft); color:var(--ink); }
   @media (max-width:560px){ .speak-note{ padding:20px; } .speak-note .sn-link{ width:100%; text-align:center; font-size:11px; letter-spacing:0; padding:11px 8px; white-space:nowrap; } }
   /* ===== THE SUMMIT, REIMAGINED (homepage) ===== */
+  .el-feature .phone{ border:8px solid #05070f; outline:1.5px solid rgba(231,206,151,0.55); border-radius:38px; overflow:hidden; background:var(--bg); box-shadow:0 24px 60px rgba(0,0,0,0.5); }
+  .el-feature .phone img{ display:block; width:100%; height:auto; }
+  .el-card{ display:grid; grid-template-columns:1fr 400px; gap:40px; background:linear-gradient(120deg, var(--bg-panel), var(--bg-panel-alt)); border:1px solid var(--rule); border-radius:4px; overflow:hidden; padding:0 0 0 44px; }
+  .el-copy{ padding:48px 0; align-self:center; }
+  .el-copy h2{ font-size:clamp(30px,4.4vw,42px); margin:0 0 10px; } .el-copy h2 em{ font-weight:400; color:var(--gold-soft); }
+  .el-copy .el-line{ font-family:'Fraunces', serif; font-size:20px; line-height:1.35; color:var(--ink); margin:0 0 14px; }
+  .el-copy p{ color:var(--ink-muted); font-size:15.5px; margin:0 0 26px; max-width:48ch; }
+  .el-pair{ position:relative; height:400px; }
+  .el-pair .phone{ position:absolute; width:196px; border-radius:32px; } .el-pair .a{ left:0; top:84px; } .el-pair .b{ right:28px; top:40px; }
+  @media (max-width:900px){ .el-card{ grid-template-columns:1fr; gap:0; padding:0 26px; } .el-copy{ padding:36px 0 8px; } .el-pair{ height:330px; width:100%; max-width:360px; margin:0 auto; } .el-pair .phone{ width:168px; } .el-pair .b{ right:0; top:24px; } .el-pair .a{ top:60px; } }
   .sr .section-head h2 em{ font-style:italic; color:var(--gold-soft); }
   .sr-tm{ font-family:'IBM Plex Mono', monospace; font-size:0.32em; vertical-align:super; margin-left:0.12em; color:var(--gold-soft); }
   .sr-map{ position:relative; display:grid; grid-template-columns:repeat(4, 1fr); gap:18px; padding-top:64px; }
@@ -598,13 +608,14 @@
           <div class="drop-panel">
             <a href="agenda.html">Agenda at a Glance</a>
             <a href="speakers.html">Confirmed Speakers</a>
+            <a href="innovation-tracks.html">Innovation Tracks</a>
           </div>
         </div>
         <div class="nav-drop" id="dropNew">
-          <button class="drop-toggle">What's New <span class="caret">▾</span></button>
+          <button class="drop-toggle">The Experience <span class="caret">▾</span></button>
           <div class="drop-panel">
             <a href="one-summit.html">The Summit, Reimagined</a>
-            <a href="whats-new.html">Prize &amp; Programs</a>
+            <a href="dns-elevate.html">DNS Elevate</a>
           </div>
         </div>
 
@@ -614,6 +625,7 @@
             <a href="leadership-wall.html">Leadership Wall</a>
             <a href="awardees.html">2026 Awardees</a>
             <a href="nominations.html">Nominations</a>
+            <a href="innovation-prize.html">Innovation Prize</a>
           </div>
         </div>
 
@@ -655,13 +667,14 @@
         <div class="cm-children">
           <a href="agenda.html">Agenda at a Glance</a>
           <a href="speakers.html">Confirmed Speakers</a>
+          <a href="innovation-tracks.html">Innovation Tracks</a>
         </div>
       </div>
       <div class="cm-cluster">
-        <div class="cm-cluster-label"><span class="cm-dot-lg"></span>What's New</div>
+        <div class="cm-cluster-label"><span class="cm-dot-lg"></span>The Experience</div>
         <div class="cm-children">
           <a href="one-summit.html">The Summit, Reimagined</a>
-          <a href="whats-new.html">Prize &amp; Programs</a>
+          <a href="dns-elevate.html">DNS Elevate</a>
         </div>
       </div>
 
@@ -671,6 +684,7 @@
           <a href="leadership-wall.html">Leadership Wall</a>
           <a href="awardees.html">2026 Awardees</a>
           <a href="nominations.html">Nominations</a>
+          <a href="innovation-prize.html">Innovation Prize</a>
         </div>
       </div>
 
@@ -813,6 +827,22 @@
     <div class="sr-foot">
       <p><strong>A living laboratory for neuroinclusive design.</strong> Guests won't just hear the case for neuroinclusion. They will spend the day inside it.</p>
       <a class="btn btn-ghost" href="one-summit.html">See how it works &rarr;</a>
+    </div>
+  </section>
+
+  <section id="dns-elevate" class="el-feature">
+    <div class="el-card">
+      <div class="el-copy">
+        <p class="kicker">The summit’s own app</p>
+        <h2>DNS <em>Elevate</em></h2>
+        <p class="el-line">Your companion in Davos. Your community all year.</p>
+        <p>Walk the airport before you land. Find a calm place when you need one. Say hello before you arrive.</p>
+        <a class="btn btn-ghost" href="dns-elevate.html">Explore DNS Elevate &rarr;</a>
+      </div>
+      <div class="el-pair">
+        <div class="phone a"><img src="elevate-calm.jpg" alt="" width="720" height="1477" loading="lazy"></div>
+        <div class="phone b"><img src="elevate-airport.jpg" alt="Two DNS Elevate screens: a map of calm places in Davos, and a route from an airport gate to the train." width="720" height="1477" loading="lazy"></div>
+      </div>
     </div>
   </section>
 
