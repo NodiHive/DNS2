@@ -164,6 +164,28 @@ window.DNS_SPEAKERS = {
   ],
   "sessions": []
  },
+ "bonfiglio": {
+  "name": "Patrice Bonfiglio",
+  "sort": "Bonfiglio",
+  "title": "Co-Founder and Chief Executive Officer, 156 Venture Capital",
+  "img": "",
+  "bio": [
+   "Patrice Bonfiglio is Co-Founder and Chief Executive Officer of 156 Venture Capital, a former hedge fund executive, and podcast host who brings a rare combination of Wall Street expertise and personal insight to organizational strategy—particularly burnout.",
+   "With nearly two decades of leadership in the institutional investment space, she most notably served as President of Sarissa Capital Management LP, where she also held roles as CFO, CCO, and COO. She operates at the highest levels of one of the world’s most demanding industries—where burnout often remains invisible until it becomes catastrophic.",
+   "She formerly served as Independent Director of Amarin Corporation plc (Nasdaq: AMRN), where she sat on the Audit and Remuneration Committees, and advises Helix Decision Science. Her experience also includes senior roles at leading alternative investment firms, including Arbalet Capital, Arrowhawk Capital Partners, Ridgefield Capital, and Pequot Capital.",
+   "In 2024, she founded The Bedrock Institute to address burnout and resilience as structural risks within critical industries, building on the launch of The Burnout Club™ media platform and The Burnout Reset and Resilience Study (BRRS-2025). Through her work, Bonfiglio challenges the notion that excellence must come at the cost of well-being and a company’s bottom line. She helps leaders recognize that burnout is not a personal failure—it is a systems problem. And systems can be changed.",
+   "Bonfiglio lives in Connecticut and is a sought-after speaker and thought leader on systems thinking and workplace transformation."
+  ],
+  "sessions": [
+   {
+    "title": "Who Gets to Shape What Comes Next?",
+    "day": "Day 2",
+    "when": "Tue · Jan 19",
+    "id": "s-who-gets-to-shape-what-comes-next",
+    "role": ""
+   }
+  ]
+ },
  "carroll": {
   "name": "Elaine Carroll",
   "sort": "Carroll",
